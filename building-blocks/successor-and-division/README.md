@@ -5,6 +5,9 @@ The link between counting by one and multiplicative divisibility.
 ## Start here
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Prescribing every finite pattern of successive gaps in distribution](every-stationary-gap-law.md)
+- [The same zeros can coexist with opposite answers about pairs two apart](same-frequencies-opposite-gaps.md)
+- [What two running counts determine about the individual building blocks](what-the-two-counts-determine.md)
 - [A simple prime factor in products of three to five consecutive integers](short-products-and-simple-factors.md)
 - [How many prime directions does counting need?](how-many-prime-directions.md)
 - [What is left after the square correction?](after-the-square-correction.md)

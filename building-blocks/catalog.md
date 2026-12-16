@@ -18,6 +18,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [Simple factors in short products](successor-and-division/short-products-and-simple-factors.md) records a proposed computer-assisted argument for lengths three, four and five of Erdős problem 137, using the December 14 powerful progressions manuscript and three finite ideal-lattice searches with logs and candidate verifiers. The full problem remains outside the result.
 
+[Two running counts](successor-and-division/what-the-two-counts-determine.md) bounds the number of individual prime locations that can be hidden by two approximate measurements and constructs all allowed triples of growth exponents. [Pairs two apart](successor-and-division/same-frequencies-opposite-gaps.md) and [successive gaps](successor-and-division/every-stationary-gap-law.md) give generalized prime systems with exactly the same right-half-plane zeros as zeta and sharply different local patterns. The latter allows any stationary law of nonnegative normalized gaps with mean at most one. These are written research drafts about real generators.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
