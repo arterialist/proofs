@@ -66,6 +66,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [How many readings make a wave?](successor-and-division/how-many-readings-make-a-wave.md) counts the frequencies accessible through a limited number of interacting readings. [One omitted reading](successor-and-division/fewest-periods-for-the-same-waves.md) and [several](successor-and-division/the-price-of-leaving-out-more-readings.md) give finite design problems. Two analytic drafts recover counting fluctuations from [the distribution of interaction orders](successor-and-division/hearing-the-zeta-zeros-in-interaction-order.md) and [price differences](successor-and-division/four-design-costs-and-the-prime-count.md).
 
+[The width of an optimal cutoff](successor-and-division/the-width-of-an-optimal-cutoff.md) gives a two-sweep leave-one-out calculation and tests it on radio observations. [One extra error](successor-and-division/why-one-extra-error-can-triple-the-ambiguity.md) leads to a proposed limit theorem in which a common unit for two costs produces an observable staircase.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

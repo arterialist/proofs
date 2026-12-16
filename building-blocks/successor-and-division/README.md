@@ -17,6 +17,8 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Checking every omitted example with two sweeps, tested on pulsar candidates](the-width-of-an-optimal-cutoff.md)
+- [Why one extra error can triple the ambiguity of an optimal cutoff](why-one-extra-error-can-triple-the-ambiguity.md)
 - [How many readings make a wave? Pulse error, tensor interactions and the Poisson law](how-many-readings-make-a-wave.md)
 - [The fewest periods for the same waves, and a separate range guarantee](fewest-periods-for-the-same-waves.md)
 - [The price of leaving out more readings](the-price-of-leaving-out-more-readings.md)
