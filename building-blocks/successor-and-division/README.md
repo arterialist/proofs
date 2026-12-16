@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [A staircase on two real microscopes](a-staircase-at-a-second-microscope.md)
 - [Division and the formation of shocks, from repeated prime factors to wave motion](division-and-the-formation-of-shocks.md)
 - [The prime dial at high magnification, conditional on independent zero frequencies](the-prime-dial-at-high-magnification.md)
 - [How the prediction did across a separate 536,870,912 steps](measuring-the-next-prime-range.md)

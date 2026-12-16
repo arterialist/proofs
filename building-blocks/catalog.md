@@ -76,6 +76,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [Division and the formation of shocks](successor-and-division/division-and-the-formation-of-shocks.md) transfers a limit theorem for numbers free of repeated factors to a wave model. The [prime version](successor-and-division/the-prime-dial-at-high-magnification.md) needs linear independence of the positive zeta ordinates in addition to RH. In a [separate sample](successor-and-division/measuring-the-next-prime-range.md) the corrected model improved over Brownian motion, while repeating the earlier observation won on the primary score.
 
+[Microscope transfer test](successor-and-division/a-staircase-at-a-second-microscope.md) measures automatic step finding on NIST's silicon carbide scans.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
