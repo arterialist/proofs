@@ -36,6 +36,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [One noisy record](successor-and-division/one-noisy-record.md) gives a proposed recovery theorem for deleted primes and square-root replacements from counts taken only at integers. [When products correct errors](successor-and-division/when-products-correct-errors.md) tests the idea under random and targeted errors. It includes a finite distance calculation and the interference level at which the reader abstains. These simulations use synthetic counts.
 
+[How many times to look](successor-and-division/how-many-times-to-look.md) gives fully checked fixed and adaptive schedules for a finite dictionary of 86 systems. The [sampling argument](successor-and-division/how-few-readings-can-work.md) proposes a logarithmic sample bound and a matching lower limit under a specified noise model in an infinite family. Neither result promises low computational cost.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

@@ -7,6 +7,8 @@ Titles link to the individual notes. A note may contain a proof, a conditional c
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Four fixed or three adaptive readings for 86 explicit possibilities](how-many-times-to-look.md)
+- [How few random readings can work?](how-few-readings-can-work.md)
 - [How one noisy record can reveal the building blocks](one-noisy-record.md)
 - [When products correct errors, with finite tests and failure cases](when-products-correct-errors.md)
 - [Two multiplication rules that first disagree after 42 trillion whole-number readings](the-first-different-integer-count.md)
