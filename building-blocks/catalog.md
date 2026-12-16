@@ -82,6 +82,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [One reading per prime through 1,024](successor-and-division/a-reading-for-each-new-direction.md) gives a verified computation using rounded zeta frequencies. A separate bound identifies when all event positions require that many noisy measurements.
 
+[Weighted detector readout](successor-and-division/an-instrument-for-sparse-events.md) uses one read per event in a simulated replay of Fermi time tags. It compares access cost, precision and the number of reply bits.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
