@@ -25,7 +25,7 @@ $$
 $$
 3. The ratio $Z_Q(s)/\zeta(s)$ is holomorphic and nonzero on $\Re s>0$, with value $a$ at one. Prime counts differ by $O(1)$ for roots and by $O(1+\log\log x)$ for deletions.
 
-The full-measure set may be taken common to all types and all $B$, by countable intersection, using integer $B$ first. For square roots, the converse below $b_0$ follows from the dimension upper bound by taking a countable sequence of exponents increasing to $b_0$. The same reasoning works for the corresponding type-restricted upper bounds.
+The full-measure set may be taken common to all types and all $B$, by countable intersection, using integer $B$ first. For square roots, the converse below $b_0$ follows from the dimension upper bound by taking a countable sequence of exponents increasing to $b_0$. A [further argument about typical rates](what-a-typical-optimal-system-must-do.md) derives the eventual growth of every such system at the threshold when the count of primes has bounded deficit. The same reasoning works for the corresponding type-restricted upper bounds.
 
 ## 2. A step that works for most remainders
 

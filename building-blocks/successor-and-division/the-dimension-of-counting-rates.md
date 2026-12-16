@@ -35,7 +35,7 @@ The dimensions are unchanged if one requires infinitely many changes and arbitra
 | $\log 2/\log 3=0.630929\ldots$ | $1$ |
 | $3/4$ | $1$ |
 
-At the transition in this table the [companion construction](almost-every-counting-rate.md) gives a stronger statement for the big-oh bound. **Almost every positive rate occurs**, and almost every one is achieved by a continuum of systems with the same zeros. Below the transition the set has length zero. This makes $\log 2/\log 3$ the smallest attainable big-oh power for almost every rate in this model.
+At the transition in this table the [companion construction](almost-every-counting-rate.md) gives a stronger statement for the big-oh bound. **Almost every positive rate occurs**, and almost every one is achieved by a continuum of systems with the same zeros. Below the transition the set has length zero. [The threshold rigidity argument](what-a-typical-optimal-system-must-do.md) distinguishes the two error bounds right at the transition when the count of primes has bounded deficit. This makes $\log 2/\log 3$ the smallest attainable big-oh power for almost every rate in this model.
 
 The special rate **one** in the revised conjecture is a different question. These results neither exhibit nor exclude a nonordinary example at rate one with the proposed little-oh bound. An exceptional set of length zero can contain any particular number. [A restricted result at rate one](when-deletions-must-be-visible.md) requires one fixed number field. The dimension here is for the set of possible rates. It is not a dimension of physical space.
 
