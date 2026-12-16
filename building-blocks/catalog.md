@@ -52,6 +52,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [When deletions must be visible](successor-and-division/when-deletions-must-be-visible.md) gives a proposed restricted form of Pavlenkov's revised Beurling conjecture. A fixed number field and a prime or zero count condition yield uniqueness up to an error exponent below $\log3/\log5$. It uses a separate lower bound on the counting fluctuations left by infinitely many sparse prime deletions with algebraic survivor density.
 
+[The dimension of counting rates](successor-and-division/the-dimension-of-counting-rates.md) studies the image of a family of arithmetics under one measurement, the rate at which products accumulate. For bounded algebraic degrees and a second observation, the proposed dimension is $\min(1,2/(2^{1/b}-1))$ when the error is bounded by a constant times $(1+\log x)^b$, $0<b<1$. The [companion argument](successor-and-division/almost-every-counting-rate.md) uses RH to reach almost every rate at the threshold $b=\log 2/\log 3$. Neither argument resolves the revised Beurling question at the specific rate one.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

@@ -17,6 +17,8 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [How the dimension of possible counting rates depends on the allowed changes](the-dimension-of-counting-rates.md)
+- [Almost every rate at the threshold and an exact two-step example](almost-every-counting-rate.md)
 - [When deletions must be visible in the count](when-deletions-must-be-visible.md)
 - [Growth bounds for transcendence of reciprocal sums and products](fast-reciprocal-sums-and-products.md)
 - [How far can you divide a sum? Hančl's question about cubing denominators](how-far-can-you-divide-a-sum.md)
