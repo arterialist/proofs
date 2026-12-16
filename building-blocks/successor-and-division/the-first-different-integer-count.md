@@ -65,6 +65,29 @@ The checks show the mediant $(a+c)/(b+d)$ attains this bound **inside** the desi
 
 The equality concerns the **cumulative counts at integer cutoffs**, not the complete lists. Looking at the precise arrival times of the individual products would reveal the difference as soon as the cutoff reached $\sqrt R$.
 
+## How likely is a random check to notice?
+
+A counter can keep looking ordinary for a long time **after** the first difference. The [second checker](../../certificates/prime-birth/count_different_readings.py) gives rigorous bounds on the number of integer cutoffs at which A and B differ. These bounds apply also to the density-one completions above.
+
+| Last cutoff $T$ | At least | At most |
+|---:|---:|---:|
+| $10^{14}$ | 64 | 65 |
+| $10^{15}$ | 6,550 | 6,615 |
+| $10^{16}$ | 655,596 | 662,151 |
+| $10^{17}$ | 65,560,256 | 66,215,882 |
+| $10^{18}$ | 6,556,026,016 | 6,621,586,280 |
+| $10^{19}$ | 655,602,601,883 | 662,158,626,893 |
+
+For independent uniform checks with replacement from 1 through $10^{19}$, a **million** checks have probability between 6.34% and 6.41% of ever noticing a difference. Reaching a 95% chance requires between 45.2 million and 45.7 million checks. If the two candidate systems are already known, **one** reading at 42,380,427,149,455 distinguishes them. The comparison assumes exact counts without noise.
+
+Here is the computation. For each $u\in U$ and each cutoff $n\le T$, the difference of the two corresponding counts is 0 or 1. Indeed the two arguments $n/\sqrt{uR}$ and $n/\sqrt{uS}$ differ by less than one, since $T(S-R)<2\lfloor\sqrt R\rfloor^3$. Thus each individual sum of count differences over $n$ counts a set of distinguishing cutoffs. These four sets may overlap. Their largest cardinality is a lower bound on the union, and their sum an upper bound. If the true proportion is $z$, the chance of at least one hit in $s$ independent checks is $1-(1-z)^s$.
+
+To calculate the sums use $F_x(t)=\sum_{n=1}^t\lfloor n x\rfloor$. Each of the two individual cumulative totals to subtract has the form $F_x(T)-F_{x/101}(T)$ with $x=1/\sqrt{uR}$ or $1/\sqrt{uS}$. For irrational $x>0$, write $a=\lfloor x\rfloor$, $y=x-a$, $m=\lfloor t y\rfloor$. Counting lattice points under the line by columns and then rows gives
+$
+ F_x(t)=a t(t+1)/2+tm-F_{1/y}(m).
+$
+The smaller argument $m<t$ makes this a finite recurrence. Starting with $x=1/\sqrt v$, represent each new slope as $(\sqrt v+b)/c$ using integer $b,c$ and rationalize the reciprocal. Integer square roots suffice for every floor. Run `python3 certificates/prime-birth/count_different_readings.py` to reproduce the table. The script checks 250 direct floor sums and compares four short ranges against the separate count formula.
+
 ## Reproduce
 
 Run `python3 certificates/prime-birth/first_integer_split.py` from the repository root. The [checker](../../certificates/prime-birth/first_integer_split.py) certifies primality by trial division or multiplicative order, checks the four brackets, and independently checks each of the 69,522 potentially distinguishing products through the first split by integer square roots. It also computes each nearby total directly using the subset formula. No numerical evaluation of zeta, assumed distribution of primes, or RH is needed for the finite claim.
