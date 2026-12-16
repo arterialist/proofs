@@ -16,6 +16,8 @@ is transcendental. More generally, the same holds with $2$ replaced by **any fix
 
 The useful extra information is that one partial sum turns into the next by adding the reciprocal of an integer. A bound for how close a single fraction can get to an algebraic number ignores this extra restriction. We make use of the restriction twice. For algebraic numbers of degree at most two, the denominators have enough common factors that we can simply cancel them. For higher degrees, we look at the arithmetic of a pair of variables together.
 
+A [longer argument](fast-reciprocal-sums-and-products.md) covers more general lists of denominators as well as products. It is not needed below.
+
 This question arose here in studying [when deletion of prime factors can be hidden from a count](why-prime-roots-survive.md). The multiplicative version of the lemma below works for the factors $1-1/p$ in the density of the integers left after such deletions. The result on sums itself does not require RH.
 
 ## 2. Two-variable estimate

@@ -48,6 +48,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [How far can you divide a sum?](successor-and-division/how-far-can-you-divide-a-sum.md) gives a proposed solution to a question in Hančl (1996). It uses the truncated Vojta inequality to control the last added reciprocal and handles the lower degrees with common factors. The argument awaits independent review.
 
+[Fast reciprocal sums and products](successor-and-division/fast-reciprocal-sums-and-products.md) proposes a common transcendence test for three operations. Growth above $\sqrt7$ suffices in the unit-numerator setting. The draft checks why an exceptional step can cube the error and why that step cannot repeat immediately.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
