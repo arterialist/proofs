@@ -17,6 +17,12 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Why adding one in finite memory forces division, and what the best counter remembers about RH](what-every-finite-counter-must-forget.md)
+- [Which remainder should a 1,000-state counter check? Exact comparisons and a 16-bit table](which-remainder-to-check.md)
+- [Recovering the zeta frequencies from a damaged bank of clocks](the-waves-in-a-damaged-remainder-clock.md)
+- [What each additional copy of a prime costs after many readings fail](the-powers-in-a-damaged-remainder-clock.md)
+- [A local smooth-number formula with the endpoint and the integrated zero sum](a-local-formula-for-smooth-numbers.md)
+- [How the optimal count of small divisors follows Ramanujan’s reciprocal sum](one-extremum-for-two-divisor-questions.md)
 - [Which periods preserve range after a bad reading, with an exact decoder](periods-that-can-withstand-a-bad-reading.md)
 - [Do six repeating readings work on real microphone delays?](hearing-delay-through-repeating-measurements.md)
 - [What almost every optimal counting rule must do, including why the factor three appears](what-a-typical-optimal-system-must-do.md)
