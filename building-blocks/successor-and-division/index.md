@@ -9,6 +9,8 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [What a finer ruler revealed across 67 million integers](what-a-finer-ruler-revealed.md)
+- [Predicting the readout over a different prime range](a-prediction-for-a-different-prime-range.md)
 - [Which parts of a wave remain visible when a ruler touches it?](how-often-a-wave-can-touch-the-ruler.md)
 - [How fast the probability of staying below a limit settles](how-fast-persistence-settles.md)
 - [A proposed size law for merged waves](a-size-law-for-merged-waves.md)
