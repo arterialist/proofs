@@ -5,6 +5,8 @@ The link between counting by one and multiplicative divisibility.
 ## Start here
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [When the prime waves identify the primes](when-the-prime-waves-identify-the-primes.md)
+- [Why a finite change can cost a logarithm](what-a-finite-change-costs.md)
 - [How many total-energy readings reveal the modes?](how-many-energy-readings.md)
 - [Testing the counting idea on molecular vibrations](recovering-vibrations-from-energy-levels.md)
 - [Prescribing every finite pattern of successive gaps in distribution](every-stationary-gap-law.md)

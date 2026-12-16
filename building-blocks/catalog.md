@@ -22,6 +22,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [Recovering vibrations from energy levels](successor-and-division/recovering-vibrations-from-energy-levels.md) tests the idea on published molecular data and reports the failures alongside the successes. [How many readings?](successor-and-division/how-many-energy-readings.md) derives a sample-size law in the ideal independent oscillator model. These are separate from the RH arguments.
 
+[When the prime waves identify the primes](successor-and-division/when-the-prime-waves-identify-the-primes.md) gives a proposed exact recovery theorem from a bounded logarithmic mean square of the product-count error and approximate one-sided matching of zeros. [What a finite change costs](successor-and-division/what-a-finite-change-costs.md) treats sublogarithmic error independently of RH if only finitely many ordinary primes are absent. The normalized count forces the ordinary system under either set of assumptions. Both are research drafts.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
