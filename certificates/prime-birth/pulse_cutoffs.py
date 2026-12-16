@@ -26,7 +26,8 @@ def read(path):
     if hashlib.sha256(blob).hexdigest() != DIGEST:
         raise ValueError("Different archive from the protocol")
     with ZipFile(BytesIO(blob)) as z:
-        raw = z.read("HTRU_2.csv")
+        # The pinned CSV uses carriage returns without line feeds.
+        raw = z.read("HTRU_2.csv").replace(b"\r", b"\n")
     data = np.loadtxt(BytesIO(raw), delimiter=",")
     assert data.shape == (17898, 9) and np.isfinite(data).all()
     assert data[:, 8].sum() == 1639 and set(data[:, 8]) == {0, 1}
