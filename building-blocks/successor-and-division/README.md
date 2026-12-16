@@ -17,6 +17,11 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [How many readings make a wave? Pulse error, tensor interactions and the Poisson law](how-many-readings-make-a-wave.md)
+- [The fewest periods for the same waves, and a separate range guarantee](fewest-periods-for-the-same-waves.md)
+- [The price of leaving out more readings](the-price-of-leaving-out-more-readings.md)
+- [Hearing the zeta zeros in every layer of the interaction order](hearing-the-zeta-zeros-in-interaction-order.md)
+- [Four design costs and the prime count, with a test at larger sizes](four-design-costs-and-the-prime-count.md)
 - [How to recover the names of prime directions with identical pulses](prime-labels-from-identical-pulses.md)
 - [Reading the staircase from optimal probabilities at finite precision](reading-prime-steps-with-finite-precision.md)
 - [Prime-power steps and two different limits in the best counter](prime-steps-in-the-best-counter.md)
