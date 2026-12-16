@@ -9,6 +9,8 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Prime-power steps and two different limits in the best counter](prime-steps-in-the-best-counter.md)
+- [A finite optimization for smaller discrepancies and why a factorial appears](a-finite-problem-for-the-counter-correction.md)
 - [Why adding one in finite memory forces division, and what the best counter remembers about RH](what-every-finite-counter-must-forget.md)
 - [Which remainder should a 1,000-state counter check? Exact comparisons and a 16-bit table](which-remainder-to-check.md)
 - [Recovering the zeta frequencies from a damaged bank of clocks](the-waves-in-a-damaged-remainder-clock.md)

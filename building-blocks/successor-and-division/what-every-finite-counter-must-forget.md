@@ -12,6 +12,8 @@ Here is the stronger connection. Suppose we know the best worst-case miss probab
 
 The hypothesis is used below in interpreting those fluctuations. The bounded-error comparison itself uses the prime number theorem and elementary probability. The [finite design example](which-remainder-to-check.md) uses neither asymptotic result.
 
+**Further results.** [The limiting staircase](prime-steps-in-the-best-counter.md) identifies the bounded correction and two different limits at prime powers. [A finite optimization](a-finite-problem-for-the-counter-correction.md) treats the remaining range.
+
 ## 1. Exact model and the optimal error
 
 The state update and initial state are deterministic for each fixed shared seed, independent of the event counts. The seed is read-only. There is no external clock, position input or fresh randomness at each step. Equal counts must always be reported equal. Distinct counts range over all nonnegative integers with difference in magnitude from 1 through $\lfloor e^Z\rfloor$. Let $V(N,Z)$ be the smallest possible worst probability of reporting equality on such a pair. The counts are fixed independently of the setting.
@@ -119,7 +121,7 @@ $$
    =-\alpha\,\frac{\psi(N)-N}{\sqrt N}
         +O_\alpha(\log^4 N/\sqrt N). \tag{6}
 $$
-Thus the optimal error inherits the **unsmoothed** fluctuations, down to a vanishing additive error in this normalization. In particular both signs occur with excursions of order at least $\log\log\log N$ along subsequences after scaling by $\sqrt N$, by [Littlewood's oscillation theorem](https://personal.math.ubc.ca/~gerg/teaching/613-Winter2023/Feb17.pdf#page=4). This differs from the bounded smooth wave in [the uniform design](the-waves-in-a-damaged-remainder-clock.md), which addresses a different sampling rule and a different size regime.
+Thus the optimal error inherits the **unsmoothed** fluctuations, down to a vanishing additive error in this normalization. In particular both signs occur with excursions of order at least $\log\log\log N$ along subsequences after scaling by $\sqrt N$, by [Littlewood's oscillation theorem](https://matwbn.icm.edu.pl/ksiazki/aa/aa40/aa4034.pdf#page=1). This differs from the bounded smooth wave in [the uniform design](the-waves-in-a-damaged-remainder-clock.md), which addresses a different sampling rule and a different size regime.
 
 **Why this matters for the original question.** One starts with an arbitrary rule for taking a single step and a finite number of states. Repetition forces a cycle. A cycle hides exactly the time differences divisible by its period. An optimal mix of cycles remembers, to bounded error on the log scale, the cumulative contribution of prime powers. No physical claim about the universe is implied by these steps. They supply a reason that identical arithmetic can appear in unrelated instruments whenever they share these constraints.
 
