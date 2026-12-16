@@ -32,6 +32,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [Many arithmetics with one count](successor-and-division/many-arithmetics-with-one-count.md) is a proposed improvement of the exponent in Pavlenkov's construction from about 0.993 to 0.841 using RH and a bound on coincidences in a branching construction. The systems can agree through any finite cutoff and share every zero in the open right half-plane. Two exact finite examples stay within eight products of ordinary counting through $10^{19}$. The revised Beurling conjecture remains outside this draft.
 
+[The first different integer count](successor-and-division/the-first-different-integer-count.md) gives two explicit systems whose totals agree at every integer before 42,380,427,149,455. Four pairs of fractions and a separate scan certify the result. Both lists can be continued to exact density one with the usual zeros and pole in the open right half-plane.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
