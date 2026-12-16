@@ -17,6 +17,8 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [How much uncertainty can another scan remove?](what-the-next-scan-can-settle.md)
+- [The minimum number of simulated rescans on two microscope profiles](choosing-the-second-scan.md)
 - [Reading sparse events and replaying 872,114 Fermi timestamps](an-instrument-for-sparse-events.md)
 - [Recovering all clock changes through 1,024 with 172 rounded readings](a-reading-for-each-new-direction.md)
 - [How stripping factors of two counts the measurements needed for a staircase](division-and-the-cost-of-a-reading.md)
