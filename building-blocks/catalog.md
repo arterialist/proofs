@@ -62,6 +62,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [Prime steps in the best counter](successor-and-division/prime-steps-in-the-best-counter.md) identifies the bounded correction for larger discrepancies. The draft predicts distinct limits at each prime-power transition. [A finite optimization](successor-and-division/a-finite-problem-for-the-counter-correction.md) treats smaller discrepancies, with twenty checked examples and a factorial asymptotic.
 
+[An experiment with identical ticks](successor-and-division/prime-labels-from-identical-pulses.md) recovers primes and higher powers through 22 states with increments, resets and comparisons. The worst miss probability alone gives the prime count at the last doubling checkpoint before a common return. [A second reader](successor-and-division/reading-prime-steps-with-finite-precision.md) uses only optimal probabilities at chosen budgets. Arithmetic bounds certify recovery through step 12 under a specified reporting tolerance.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
