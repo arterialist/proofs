@@ -9,6 +9,8 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Which periods preserve range after a bad reading, with an exact decoder](periods-that-can-withstand-a-bad-reading.md)
+- [Do six repeating readings work on real microphone delays?](hearing-delay-through-repeating-measurements.md)
 - [What almost every optimal counting rule must do, including why the factor three appears](what-a-typical-optimal-system-must-do.md)
 - [How the dimension of possible counting rates depends on the allowed changes](the-dimension-of-counting-rates.md)
 - [Almost every rate at the threshold and an exact two-step example](almost-every-counting-rate.md)

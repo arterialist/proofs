@@ -109,9 +109,9 @@ def curves(h1, h2, p):
     return all_bins, single
 
 
-def delay_estimate(indices):
+def delay_estimate(indices, faults=1):
     y = [Fraction(int(i), RES*TICK) for i in indices]
-    out = feasible_extremes(CLOCKS, y, RADIUS/TICK, 1, -WIDTH//TICK, WIDTH//TICK)
+    out = feasible_extremes(CLOCKS, y, RADIUS/TICK, faults, -WIDTH//TICK, WIDTH//TICK)
     if out is None:
         return np.nan
     a, b = out
@@ -121,6 +121,14 @@ def delay_estimate(indices):
 
 def scan(curve):
     return float(LAGS[curve.argmax()])/RES
+
+
+def gap(curve, circular=False):
+    best = curve.argmax()
+    distance = np.abs(np.arange(len(curve)) - best)
+    if circular:
+        distance = np.minimum(distance, len(curve)-distance)
+    return curve[best] - curve[distance > 8*RES].max()
 
 
 def curved_estimates(scores):
@@ -151,6 +159,7 @@ def cross_spectrum(x):
 
 def measure(name, path):
     x, travel = read_config(name, path)
+    onset = np.argmax(5*np.abs(x) >= np.max(np.abs(x), axis=1, keepdims=True), axis=1)
     folded = [fold_fft(x, p) for p in P]
     h, chosen, exponent, zoom = cross_spectrum(x)
     for i, j in combinations(range(len(CHANNELS)), 2):
@@ -159,7 +168,10 @@ def measure(name, path):
         data = dict(config=name, speaker=name[0], mic1=CHANNELS[i], mic2=CHANNELS[j],
                     local=int(i//2 == j//2), geometry=ref)
         cs = phases(h[i], h[j])
-        data["random"] = scan((exponent @ cs[chosen]).real)
+        data["onset"] = int(onset[j] - onset[i])
+        sparse = (exponent @ cs[chosen]).real
+        data["random"] = scan(sparse)
+        data["random_gap"] = gap(sparse)
         data["full"] = scan(zoom(cs.conj()).real)
         multi, mono = zip(*(curves(f[i], f[j], p) for f, p in zip(folded, P)))
         ix = [int(c.argmax()) for c in multi]
@@ -167,8 +179,12 @@ def measure(name, path):
         errors = [abs((k/RES-ref+p/2) % p - p/2) for k, p in zip(ix, P)]
         data["fit"] = sum(d <= float(RADIUS) for d in errors)
         data["peaks"] = delay_estimate(ix)
+        data["all6"] = delay_estimate(ix, faults=0)
         scores = np.stack([v[a] for v, a in zip(multi, LOOKUP)])
         data["pooled"], data["five"] = curved_estimates(scores)
+        data["pooled_gap"] = gap(scores.sum(axis=0))
+        data["five_gap"] = gap(scores.sum(axis=0)-scores.min(axis=0))
+        data["individual_gap"] = np.mean([gap(c, circular=True) for c in multi])
         if data["fit"] >= 5:
             assert abs(data["peaks"] - ref) <= float(RADIUS) + 1e-10
         for k, p in enumerate(P):

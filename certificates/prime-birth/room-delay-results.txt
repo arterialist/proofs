@@ -1,0 +1,246 @@
+DFT grid and pure-delay checks passed. Distinct comb frequencies: 96
+0000 1 5 5 0 6 10
+0001 3 13 13 0 11 15
+0002 3 11 11 0 11 15
+0003 0 7 7 1 4 14
+0010 1 5 4 0 3 7
+0011 1 2 1 0 2 3
+0020 2 2 2 0 1 2
+0021 2 2 2 1 3 3
+0100 0 4 3 0 1 6
+0101 3 7 6 0 6 9
+0102 4 8 8 1 10 10
+0103 3 4 3 0 5 7
+0110 1 1 1 0 2 1
+0111 1 1 1 0 1 1
+0120 2 2 2 1 2 2
+0121 2 2 2 1 2 2
+1000 2 9 9 0 11 15
+1001 10 14 14 0 11 14
+1002 8 8 8 0 10 9
+1003 3 6 9 1 8 10
+1010 2 5 5 0 4 5
+1011 3 3 3 0 3 3
+1020 0 1 1 1 2 2
+1021 4 4 4 2 4 4
+1100 5 5 5 0 6 6
+1101 5 6 5 0 4 4
+1102 7 7 7 2 7 7
+1103 8 10 10 0 10 10
+1110 0 1 1 0 1 1
+1111 1 1 1 0 1 1
+1120 2 2 2 1 2 2
+1121 2 2 2 1 2 2
+Columns per method: trials, answers, within two, misses above eight, all rotations right
+0 pairs 240 fit>=5 25 fit6 13
+plain       peaks 240 51 29 12 29
+plain      pooled 240 240 76 140 76
+plain        five 240 240 71 146 71
+plain fundamental 240 12 5 3 5
+plain      random 240 240 70 149 70
+plain        full 240 240 107 92 107
+fault       peaks 1440 167 96 35 13
+fault      pooled 1440 1440 329 997 27
+fault        five 1440 1440 356 959 38
+1 pairs 240 fit>=5 56 fit6 39
+plain       peaks 240 151 62 46 62
+plain      pooled 240 240 84 103 84
+plain        five 240 240 86 99 86
+plain fundamental 240 12 8 3 8
+plain      random 240 240 86 102 86
+plain        full 240 240 95 86 95
+fault       peaks 1440 664 285 205 42
+fault      pooled 1440 1440 486 648 66
+fault        five 1440 1440 499 626 76
+all pairs 480 fit>=5 81 fit6 52
+plain       peaks 480 202 91 58 91
+plain      pooled 480 480 160 243 160
+plain        five 480 480 157 245 157
+plain fundamental 480 24 13 6 13
+plain      random 480 480 156 251 156
+plain        full 480 480 202 178 202
+fault       peaks 2880 831 381 240 55
+fault      pooled 2880 2880 815 1645 93
+fault        five 2880 2880 855 1585 114
+local pairs 96 fit>=5 33 fit6 21
+plain       peaks 96 59 39 6 39
+plain      pooled 96 96 61 16 61
+plain        five 96 96 60 17 60
+plain fundamental 96 12 7 3 7
+plain      random 96 96 62 17 62
+plain        full 96 96 65 8 65
+fault       peaks 576 249 151 29 22
+fault      pooled 576 576 324 152 39
+fault        five 576 576 341 129 50
+cross pairs 384 fit>=5 48 fit6 31
+plain       peaks 384 143 52 52 52
+plain      pooled 384 384 99 227 99
+plain        five 384 384 97 228 97
+plain fundamental 384 12 6 3 6
+plain      random 384 384 94 234 94
+plain        full 384 384 137 170 137
+fault       peaks 2304 582 230 211 33
+fault      pooled 2304 2304 491 1493 54
+fault        five 2304 2304 514 1456 64
+DFT grid and pure-delay checks passed. Distinct comb frequencies: 96
+2000 8 12 13 0 10 14
+2001 10 15 15 0 15 15
+2002 8 15 15 0 15 15
+2003 4 5 5 1 8 14
+2010 4 10 10 0 7 15
+2011 5 6 6 0 6 6
+2020 2 2 2 1 2 2
+2021 3 3 3 2 4 4
+2100 7 9 9 0 10 10
+2101 10 10 10 1 10 10
+2102 10 10 10 0 10 10
+2103 9 10 10 0 10 10
+2110 2 4 5 0 6 10
+2111 3 3 3 0 3 3
+2120 2 6 6 0 6 6
+2121 5 6 6 1 5 6
+Columns per method: trials, answers, within two, misses above eight, all rotations right
+2 pairs 240 fit>=5 83 fit6 58
+plain       peaks 240 145 92 26 92
+plain      pooled 240 240 126 81 126
+plain        five 240 240 128 80 128
+plain fundamental 240 9 6 2 6
+plain      random 240 240 127 77 127
+plain        full 240 240 150 48 150
+fault       peaks 1440 649 410 97 62
+fault      pooled 1440 1440 729 519 104
+fault        five 1440 1440 742 506 109
+all pairs 240 fit>=5 83 fit6 58
+plain       peaks 240 145 92 26 92
+plain      pooled 240 240 126 81 126
+plain        five 240 240 128 80 128
+plain fundamental 240 9 6 2 6
+plain      random 240 240 127 77 127
+plain        full 240 240 150 48 150
+fault       peaks 1440 649 410 97 62
+fault      pooled 1440 1440 729 519 104
+fault        five 1440 1440 742 506 109
+local pairs 48 fit>=5 28 fit6 24
+plain       peaks 48 38 30 3 30
+plain      pooled 48 48 36 5 36
+plain        five 48 48 36 5 36
+plain fundamental 48 5 4 1 4
+plain      random 48 48 37 5 37
+plain        full 48 48 39 3 39
+fault       peaks 288 199 156 13 25
+fault      pooled 288 288 212 39 33
+fault        five 288 288 214 37 34
+cross pairs 192 fit>=5 55 fit6 34
+plain       peaks 192 107 62 23 62
+plain      pooled 192 192 90 76 90
+plain        five 192 192 92 75 92
+plain fundamental 192 4 2 1 2
+plain      random 192 192 90 72 90
+plain        full 192 192 111 45 111
+fault       peaks 1152 450 254 84 37
+fault      pooled 1152 1152 517 480 71
+fault        five 1152 1152 528 469 75
+Speakers 01 Answers and (within 2, above 8) vs geometry onset full
+       peaks 202 91 58 190 9 196 5
+      pooled 480 160 243 322 141 343 130
+        five 480 157 245 313 152 333 139
+ fundamental 24 13 6 18 2 20 2
+      random 480 156 251 319 150 341 134
+        full 480 202 178 415 48 480 0
+       onset 480 231 159 480 0 415 48
+Matched coverage for all6
+        all6 121 57 33 120 1 121 0
+      pooled 121 59 29 120 1 121 0
+        five 121 56 30 120 1 121 0
+      random 121 54 31 120 1 121 0
+  individual 121 57 32 119 2 121 0
+Fallback. Changed at all, by more than 2, by more than 8: 103 0 0
+geometry gains 2 losses 1
+onset gains 0 losses 0
+Matched coverage for peaks
+       peaks 202 91 58 190 9 196 5
+      pooled 202 94 57 194 8 202 0
+        five 202 93 56 194 8 202 0
+      random 202 83 68 191 10 199 3
+  individual 202 93 60 189 10 196 5
+Six faults per pair. Original broadband reference. Answers, within 2, above 8, all six.
+peaks 831 812 18 121
+pooled 2880 1766 1083 217
+five 2880 1855 990 251
+all6 by setup (config, answers, within 2 vs geometry, onset, full)
+0000 0 0 0 0
+0001 0 0 0 0
+0002 1 1 1 1
+0003 0 0 0 0
+0010 1 1 1 1
+0011 2 1 2 2
+0020 0 0 0 0
+0021 0 0 0 0
+0100 0 0 0 0
+0101 1 1 1 1
+0102 7 4 7 7
+0103 2 2 2 2
+0110 0 0 0 0
+0111 0 0 0 0
+0120 4 2 3 4
+0121 2 1 2 2
+1000 1 1 1 1
+1001 2 2 2 2
+1002 10 7 10 10
+1003 1 1 1 1
+1010 1 1 1 1
+1011 3 2 3 3
+1020 3 0 3 3
+1021 5 3 5 5
+1100 5 2 5 5
+1101 13 6 13 13
+1102 15 7 15 15
+1103 11 7 11 11
+1110 2 0 2 2
+1111 8 1 8 8
+1120 15 2 15 15
+1121 6 2 6 6
+Speakers 2 Answers and (within 2, above 8) vs geometry onset full
+       peaks 145 92 26 132 3 140 3
+      pooled 240 126 81 164 43 189 43
+        five 240 128 80 168 40 192 40
+ fundamental 9 6 2 7 1 7 1
+      random 240 127 77 175 28 202 32
+        full 240 150 48 201 5 240 0
+       onset 240 159 42 240 0 201 5
+Matched coverage for all6
+        all6 99 63 13 98 0 99 0
+      pooled 99 65 14 96 0 99 0
+        five 99 65 13 96 0 99 0
+      random 99 64 16 94 0 99 0
+  individual 99 62 17 96 0 99 0
+Fallback. Changed at all, by more than 2, by more than 8: 74 0 0
+geometry gains 1 losses 0
+onset gains 1 losses 0
+Matched coverage for peaks
+       peaks 145 92 26 132 3 140 3
+      pooled 145 96 23 132 0 143 0
+        five 145 96 23 130 0 141 0
+      random 145 97 24 135 0 144 1
+  individual 145 91 29 127 3 138 3
+Six faults per pair. Original broadband reference. Answers, within 2, above 8, all six.
+peaks 649 638 9 99
+pooled 1440 1086 312 152
+five 1440 1101 292 165
+all6 by setup (config, answers, within 2 vs geometry, onset, full)
+2000 3 3 3 3
+2001 6 6 6 6
+2002 5 5 5 5
+2003 2 2 2 2
+2010 2 2 2 2
+2011 5 5 5 5
+2020 4 1 4 4
+2021 7 2 7 7
+2100 8 4 8 8
+2101 13 8 13 13
+2102 15 10 15 15
+2103 12 7 12 12
+2110 1 1 1 1
+2111 3 3 3 3
+2120 9 2 9 9
+2121 4 2 3 4

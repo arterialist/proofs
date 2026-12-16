@@ -56,6 +56,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [What a typical optimal system must do](successor-and-division/what-a-typical-optimal-system-must-do.md) proposes a distinction between constant multiples and vanishing fractions of the threshold error. With bounded algebraic degree and a bounded difference in prime counts, almost every rate permits a continuum of systems at the threshold. Every such system must eventually use square roots, with the logarithms of successive changed primes tripling up to summable relative errors. An exact sign test shows a difficulty in treating unbounded prime deficits.
 
+[Which periods can withstand a bad reading?](successor-and-division/periods-that-can-withstand-a-bad-reading.md) applies the prime-power clock to phase measurements. With one arbitrary fault the periods 5, 7, 8, 9, 11 and 13 give the same arithmetic guarantee as all fourteen. A [test on measured delays](successor-and-division/hearing-delay-through-repeating-measurements.md) distinguishes agreement with a broadband signal estimate from agreement with the published room geometry.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
