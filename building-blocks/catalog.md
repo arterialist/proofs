@@ -50,6 +50,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [Fast reciprocal sums and products](successor-and-division/fast-reciprocal-sums-and-products.md) proposes a common transcendence test for three operations. Growth above $\sqrt7$ suffices in the unit-numerator setting. The draft checks why an exceptional step can cube the error and why that step cannot repeat immediately.
 
+[When deletions must be visible](successor-and-division/when-deletions-must-be-visible.md) gives a proposed restricted form of Pavlenkov's revised Beurling conjecture. A fixed number field and a prime or zero count condition yield uniqueness up to an error exponent below $\log3/\log5$. It uses a separate lower bound on the counting fluctuations left by infinitely many sparse prime deletions with algebraic survivor density.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

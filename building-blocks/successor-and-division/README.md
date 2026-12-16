@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [When deletions must be visible in the count](when-deletions-must-be-visible.md)
 - [Growth bounds for transcendence of reciprocal sums and products](fast-reciprocal-sums-and-products.md)
 - [How far can you divide a sum? Hančl's question about cubing denominators](how-far-can-you-divide-a-sum.md)
 - [Why prime roots survive when the counting error is smaller than a logarithm](why-prime-roots-survive.md)
