@@ -5,6 +5,9 @@ The link between counting by one and multiplicative divisibility.
 ## Start here
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [An experiment identifying the building blocks from scale comparisons](reading-the-generators-by-changing-scale.md)
+- [The tensor in the counting errors](the-tensor-in-the-counting-errors.md)
+- [Typical fluctuations and the largest counting mistakes](the-size-and-distribution-of-counting-errors.md)
 - [How many changed primes can stay hidden?](how-many-changed-primes-can-stay-hidden.md)
 - [From inexact zeros to nearly every prime](from-inexact-zeros-to-nearly-every-prime.md)
 - [When the prime waves identify the primes](when-the-prime-waves-identify-the-primes.md)
