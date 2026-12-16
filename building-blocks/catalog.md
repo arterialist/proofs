@@ -24,6 +24,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [When the prime waves identify the primes](successor-and-division/when-the-prime-waves-identify-the-primes.md) gives a proposed exact recovery theorem from a bounded logarithmic mean square of the product-count error and approximate one-sided matching of zeros. [What a finite change costs](successor-and-division/what-a-finite-change-costs.md) treats sublogarithmic error independently of RH if only finitely many ordinary primes are absent. The normalized count forces the ordinary system under either set of assumptions. Both are research drafts.
 
+[From inexact zeros to nearly every prime](successor-and-division/from-inexact-zeros-to-nearly-every-prime.md) gives conditions under which sufficiently close one-sided zero matching forces the full interior zero sets to agree exactly. [How many changed primes can stay hidden?](successor-and-division/how-many-changed-primes-can-stay-hidden.md) bounds the number of detectable changes by the order of $\log\log X$ under a polylogarithmic error in the count of all products. Pavlenkov's example attains that order. Both are written drafts using RH.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
