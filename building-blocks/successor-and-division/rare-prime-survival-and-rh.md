@@ -18,7 +18,7 @@ $$
 For integer $X$ the integral is a finite sum. Each variance at $n=X,\ldots,2X-1$ gets weight $m(n^{-\alpha}-(n+1)^{-\alpha})/(\alpha\log 2)$. No zeta values are needed.
 
 **Theorem 1.** For $X$ real or integral the joint limit exists and equals one.
-$
+$$
 \boxed{\lim_{\substack{m\to\infty\\X\to\infty}}\mathcal V_m(X)=1.}
 \tag{1}
 $$

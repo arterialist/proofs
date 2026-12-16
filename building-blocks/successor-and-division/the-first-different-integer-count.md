@@ -83,9 +83,9 @@ For independent uniform checks with replacement from 1 through $10^{19}$, a **mi
 Here is the computation. For each $u\in U$ and each cutoff $n\le T$, the difference of the two corresponding counts is 0 or 1. Indeed the two arguments $n/\sqrt{uR}$ and $n/\sqrt{uS}$ differ by less than one, since $T(S-R)<2\lfloor\sqrt R\rfloor^3$. Thus each individual sum of count differences over $n$ counts a set of distinguishing cutoffs. These four sets may overlap. Their largest cardinality is a lower bound on the union, and their sum an upper bound. If the true proportion is $z$, the chance of at least one hit in $s$ independent checks is $1-(1-z)^s$.
 
 To calculate the sums use $F_x(t)=\sum_{n=1}^t\lfloor n x\rfloor$. Each of the two individual cumulative totals to subtract has the form $F_x(T)-F_{x/101}(T)$ with $x=1/\sqrt{uR}$ or $1/\sqrt{uS}$. For irrational $x>0$, write $a=\lfloor x\rfloor$, $y=x-a$, $m=\lfloor t y\rfloor$. Counting lattice points under the line by columns and then rows gives
-$
+$$
  F_x(t)=a t(t+1)/2+tm-F_{1/y}(m).
-$
+$$
 The smaller argument $m<t$ makes this a finite recurrence. Starting with $x=1/\sqrt v$, represent each new slope as $(\sqrt v+b)/c$ using integer $b,c$ and rationalize the reciprocal. Integer square roots suffice for every floor. Run `python3 certificates/prime-birth/count_different_readings.py` to reproduce the table. The script checks 250 direct floor sums and compares four short ranges against the separate count formula.
 
 ## Reproduce

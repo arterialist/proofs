@@ -133,13 +133,13 @@ If each root has its own deleted prime, the quotient of zeta functions is a fini
 ## 8. A fully explicit inequality for a rational extra scale
 
 For the single extra label $q=u/v$ with $u>v\ge2$ coprime and $d>1$, there is a short proof of an explicit bound valid for **every** $m\ge1$:
-$
+$$
 \sup_{0\le x\le d u^{m-1}}|E_q(x)|\ge \frac{m}{4\pi}. \tag{10}
-$
+$$
 Average $\sum_{0\le j<m} f(x/q^j)$ over the common period $d u^{m-1}$ with the nonnegative weight
-$
+$$
 \prod_{0\le i<m}\left(1+\mu(d)\sin(2\pi q^{-i}x/d)\right).
-$
+$$
 It has mean one. In fact, for a nonempty signed sum of these frequencies let $i,k$ be the least and greatest chosen indices. With common denominator $u^k$ and the factor $1/d$ suppressed, its numerator is coprime to $u$ if $k>0$, by reduction modulo every prime dividing $u$. This also excludes a zero sum when $k>0$, and $k=0$ is immediate. If this signed sum equals $h(v/u)^j$ for an integer $h\ne0$ then $j\ge k$. Canceling $v^i$ and reducing modulo any prime factor of $v$ gives $j\le i$. Hence $i=k=j$ and $|h|=1$.
 
 By (4) the weighted mean is therefore $m/(2\pi)$. But the sum telescopes to $E_q(x)-E_q(x/q^m)$. At least one term must have absolute value at least $m/(4\pi)$ somewhere in the stated range. For $q=3/2$ the right endpoint in (10) is $6\cdot3^{m-1}$. This bound needs no unspecified constants.
