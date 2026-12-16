@@ -70,6 +70,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [A single distance built from the zeta zeros](successor-and-division/where-the-rotations-change-direction.md) has corners at exactly the prime powers. A [finite reconstruction](successor-and-division/reading-a-thousand-steps-from-zeros.md) recovers every clock gain from 2 to 1,024 after rounding and deleting frequencies. The [raw readout](successor-and-division/the-raw-readout.md) sees only 63 primes there. [Bounds on near ties and perturbations](successor-and-division/how-far-apart-can-two-near-winners-be.md) separate two kinds of error across a sweep.
 
+[A contact estimate](successor-and-division/how-often-a-wave-can-touch-the-ruler.md) connects the missing readings to a model of wave steepening. [Persistence and conditioning](successor-and-division/how-fast-persistence-settles.md) and [the law for shock sizes](successor-and-division/a-size-law-for-merged-waves.md) give proposed refinements with power bounds on the remainders. The [test plan](successor-and-division/wave-resolution-test-plan.md) specifies comparisons with arithmetic and simulated waves.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

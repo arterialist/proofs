@@ -17,6 +17,10 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Which parts of a wave remain visible when a ruler touches it?](how-often-a-wave-can-touch-the-ruler.md)
+- [How fast the probability of staying below a limit settles](how-fast-persistence-settles.md)
+- [A proposed size law for merged waves](a-size-law-for-merged-waves.md)
+- [Resolution measurements specified before running the arithmetic and Gaussian comparisons](wave-resolution-test-plan.md)
 - [Where the rotations change direction, and a dial for all and only primes](where-the-rotations-change-direction.md)
 - [Recovering all 1,023 changes or nonchanges from rounded frequencies with 152 missing entries](reading-a-thousand-steps-from-zeros.md)
 - [How the same signal hides primes under a different readout](the-raw-readout.md)
