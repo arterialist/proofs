@@ -20,9 +20,9 @@ def score_split(x, rule="pair"):
         raise ValueError("need at least three distinct, increasing positive levels")
     if not all(isinstance(y, int) for y in x):
         raise TypeError("give integer multiples of a common unit")
-    # A first-energy multiple is never farther than x[0] from any later
-    # target. No competitive candidate lies above max(x) + x[0].
-    stop = x[-1] + x[0]
+    # In closure mode a first-energy multiple is within x[0] of every
+    # later target. For pairs alone, 2*x[-2] can be necessary.
+    stop = x[-1] + x[0] if rule == 'closure' else 2*x[-2]
     scores = []
     sums = set()
     previous = {0}

@@ -7,6 +7,8 @@ Titles link to the individual notes. A note may contain a proof, a conditional c
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [How many total-energy readings reveal the modes?](how-many-energy-readings.md)
+- [Testing the counting idea on molecular vibrations](recovering-vibrations-from-energy-levels.md)
 - [Prescribing every finite pattern of successive gaps in distribution](every-stationary-gap-law.md)
 - [The same zeros can coexist with opposite answers about pairs two apart](same-frequencies-opposite-gaps.md)
 - [What two running counts determine about the individual building blocks](what-the-two-counts-determine.md)

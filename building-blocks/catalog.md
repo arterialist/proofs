@@ -20,6 +20,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [Two running counts](successor-and-division/what-the-two-counts-determine.md) bounds the number of individual prime locations that can be hidden by two approximate measurements and constructs all allowed triples of growth exponents. [Pairs two apart](successor-and-division/same-frequencies-opposite-gaps.md) and [successive gaps](successor-and-division/every-stationary-gap-law.md) give generalized prime systems with exactly the same right-half-plane zeros as zeta and sharply different local patterns. The latter allows any stationary law of nonnegative normalized gaps with mean at most one. These are written research drafts about real generators.
 
+[Recovering vibrations from energy levels](successor-and-division/recovering-vibrations-from-energy-levels.md) tests the idea on published molecular data and reports the failures alongside the successes. [How many readings?](successor-and-division/how-many-energy-readings.md) derives a sample-size law in the ideal independent oscillator model. These are separate from the RH arguments.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
