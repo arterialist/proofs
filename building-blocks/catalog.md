@@ -44,6 +44,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [Which vibration repeats?](successor-and-division/which-vibration-repeats.md) asks how to distinguish a new motion from a second excitation. The first test is brittle when a level goes missing. The [error certificates](successor-and-division/which-measurement-can-withstand-error.md) show that a single rotational group maximizes the tolerance within a specified class of comparisons for the starting assignment in these tables. Measurements and calculations are distinguished. The physical experiments use no RH assumption.
 
+[Why prime roots survive](successor-and-division/why-prime-roots-survive.md) proposes a classification under two hypotheses on the observations. For algebraic generators of bounded degree, sublogarithmic product-count error and matching interior zeros force every remaining label to be an exact root of a distinct ordinary prime, allowing outright deletions. A separate bound on exceptional algebraic labels permits other real generators. This is a proof draft with finite stress tests. The revised Beurling conjecture remains open here.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

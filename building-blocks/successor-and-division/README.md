@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Why prime roots survive when the counting error is smaller than a logarithm](why-prime-roots-survive.md)
 - [Which vibration repeats? Tests with later counts and different rotations](which-vibration-repeats.md)
 - [What one measurement can withstand, with exact error limits on published spectra](which-measurement-can-withstand-error.md)
 - [How sampling and corrupted readings limit the range of identifiable primes](the-resolution-of-an-integer-counter.md)
