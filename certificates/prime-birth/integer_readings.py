@@ -86,13 +86,13 @@ def conditions(order, rng):
     yield "row", damaged
 
 
-def amplitudes(signal, check):
+def amplitudes(signal, check, probes=PROBES):
     """Off-grid Fourier means via centered Taylor terms at the nearest FFT bin."""
     length = len(signal)
     n = np.arange(1, length+1, dtype=float)
     t = n/length
     residual = signal-t*(2*signal.sum()/(length+1))
-    position = length/np.sqrt(PROBES)
+    position = length/np.sqrt(probes)
     nearest = np.rint(position).astype(np.int64)
     reflected = nearest > length//2
     indices = np.where(reflected, length-nearest, nearest)
@@ -108,11 +108,11 @@ def amplitudes(signal, check):
         weights *= t-.5
     discrepancy = 0.
     if check:
-        for idx in [0, 1, 2, 5, len(PROBES)//2, len(PROBES)-1, int(np.argmax(abs(tail)))]:
-            direct = np.mean(residual*np.exp((-2j*pi/np.sqrt(PROBES[idx]))*n))
+        for idx in [0, 1, 2, 5, len(probes)//2, len(probes)-1, int(np.argmax(abs(tail)))]:
+            direct = np.mean(residual*np.exp((-2j*pi/np.sqrt(probes[idx]))*n))
             discrepancy = max(discrepancy, abs(direct-result[idx]))
         assert discrepancy < 1.e-7
-    return dict(zip(PROBES, result)), discrepancy
+    return dict(zip(probes, result)), discrepancy
 
 
 def read(scores):

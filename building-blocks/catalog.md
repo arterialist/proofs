@@ -34,6 +34,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [The first different integer count](successor-and-division/the-first-different-integer-count.md) gives two explicit systems whose totals agree at every integer before 42,380,427,149,455. Four pairs of fractions and a separate scan certify the result. Both lists can be continued to exact density one with the usual zeros and pole in the open right half-plane.
 
+[One noisy record](successor-and-division/one-noisy-record.md) gives a proposed recovery theorem for deleted primes and square-root replacements from counts taken only at integers. [When products correct errors](successor-and-division/when-products-correct-errors.md) tests the idea under random and targeted errors. It includes a finite distance calculation and the interference level at which the reader abstains. These simulations use synthetic counts.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
