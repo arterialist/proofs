@@ -74,6 +74,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [First resolution comparison](successor-and-division/what-a-finer-ruler-revealed.md) records the arithmetic and Gaussian samples. The finite Brownian approximation missed the prime measurement. The [next test](successor-and-division/a-prediction-for-a-different-prime-range.md) uses the exact short-distance variance before testing a fresh interval.
 
+[Division and the formation of shocks](successor-and-division/division-and-the-formation-of-shocks.md) transfers a limit theorem for numbers free of repeated factors to a wave model. The [prime version](successor-and-division/the-prime-dial-at-high-magnification.md) needs linear independence of the positive zeta ordinates in addition to RH. In a [separate sample](successor-and-division/measuring-the-next-prime-range.md) the corrected model improved over Brownian motion, while repeating the earlier observation won on the primary score.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

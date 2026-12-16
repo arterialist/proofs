@@ -17,6 +17,9 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Division and the formation of shocks, from repeated prime factors to wave motion](division-and-the-formation-of-shocks.md)
+- [The prime dial at high magnification, conditional on independent zero frequencies](the-prime-dial-at-high-magnification.md)
+- [How the prediction did across a separate 536,870,912 steps](measuring-the-next-prime-range.md)
 - [What a finer ruler revealed across 67 million integers](what-a-finer-ruler-revealed.md)
 - [Predicting the readout over a different prime range](a-prediction-for-a-different-prime-range.md)
 - [Which parts of a wave remain visible when a ruler touches it?](how-often-a-wave-can-touch-the-ruler.md)
