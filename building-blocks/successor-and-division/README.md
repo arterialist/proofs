@@ -10,13 +10,15 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 
 **Can we recover the rules that produced a count?** Try allowing real numbers as building blocks. [Two lists](the-first-different-integer-count.md) first give different whole-number totals at 42,380,427,149,455. They agree again one step later. This is an exact integer calculation. In a [separate experiment](how-many-times-to-look.md), three carefully chosen readings identify which of 86 known lists made a record. Pages 7–12 cover the examples, the measurement limits and how to use products to recover damaged clues.
 
-**Can this help us measure something real?** Pages 13–15 compare [vibrations in water](recovering-vibrations-from-energy-levels.md) with [recorded woodwind notes](can-you-hear-a-missing-prime.md). Both tests ask whether one observation can be explained by a combination of others. Both have failures. Neither experiment requires RH.
+**Can this help us measure something real?** Pages 13–15 compare [vibrations in water](recovering-vibrations-from-energy-levels.md) with [recorded woodwind notes](can-you-hear-a-missing-prime.md). Both tests ask whether one observation can be explained by a combination of others. Both have failures. The [follow-up using changes of rotation](which-vibration-repeats.md) distinguishes closely spaced levels and [checks how much error the answer can tolerate](which-measurement-can-withstand-error.md). These experiments do not require RH.
 
 **What remains to be explained?** Pages 16–20 explore [compressing the record of prime powers](how-many-prime-directions.md), [different errors behind similar signals](whole-prime-spectrum-and-counts.md) and [whether zeta zeros repeat](prime-steps-and-their-products.md). The proposed theorems in the new notes await independent review. The checks on finite examples have a narrower scope.
 
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Which vibration repeats? Tests with later counts and different rotations](which-vibration-repeats.md)
+- [What one measurement can withstand, with exact error limits on published spectra](which-measurement-can-withstand-error.md)
 - [How sampling and corrupted readings limit the range of identifiable primes](the-resolution-of-an-integer-counter.md)
 - [Four fixed or three adaptive readings for 86 explicit possibilities](how-many-times-to-look.md)
 - [How few random readings can work?](how-few-readings-can-work.md)

@@ -9,6 +9,8 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Which vibration repeats? Tests with later counts and different rotations](which-vibration-repeats.md)
+- [What one measurement can withstand, with exact error limits on published spectra](which-measurement-can-withstand-error.md)
 - [How sampling and corrupted readings limit the range of identifiable primes](the-resolution-of-an-integer-counter.md)
 - [Four fixed or three adaptive readings for 86 explicit possibilities](how-many-times-to-look.md)
 - [How few random readings can work?](how-few-readings-can-work.md)

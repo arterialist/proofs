@@ -42,6 +42,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [The resolution of an integer counter](successor-and-division/the-resolution-of-an-integer-counter.md) proposes matching exponent bounds for recovering hidden prime replacements. It compares full records, random samples and sparse errors in the branching family. The family and access model are part of the claim.
 
+[Which vibration repeats?](successor-and-division/which-vibration-repeats.md) asks how to distinguish a new motion from a second excitation. The first test is brittle when a level goes missing. The [error certificates](successor-and-division/which-measurement-can-withstand-error.md) show that a single rotational group maximizes the tolerance within a specified class of comparisons for the starting assignment in these tables. Measurements and calculations are distinguished. The physical experiments use no RH assumption.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
