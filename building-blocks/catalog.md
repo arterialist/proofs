@@ -30,6 +30,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [Can you hear a missing prime?](successor-and-division/can-you-hear-a-missing-prime.md) tests two frequency comparisons motivated by arithmetic on real University of Iowa and Philharmonia Orchestra recordings. The low clarinet has a consistent ordering against matched bassoon and oboe notes. Simple alternatives compete on individual notes. The transfer is from divisibility to acoustics and does not require RH.
 
+[Many arithmetics with one count](successor-and-division/many-arithmetics-with-one-count.md) is a proposed improvement of the exponent in Pavlenkov's construction from about 0.993 to 0.841 using RH and a bound on coincidences in a branching construction. The systems can agree through any finite cutoff and share every zero in the open right half-plane. Two exact finite examples stay within eight products of ordinary counting through $10^{19}$. The revised Beurling conjecture remains outside this draft.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

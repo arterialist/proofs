@@ -5,6 +5,7 @@ The link between counting by one and multiplicative divisibility.
 ## Start here
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [A continuum of alternatives with a smaller counting error, using RH](many-arithmetics-with-one-count.md)
 - [Can you hear a missing prime? Measurements on two collections of woodwind notes](can-you-hear-a-missing-prime.md)
 - [An experiment identifying the building blocks from scale comparisons](reading-the-generators-by-changing-scale.md)
 - [The tensor in the counting errors](the-tensor-in-the-counting-errors.md)

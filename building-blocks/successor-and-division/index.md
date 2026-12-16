@@ -7,6 +7,7 @@ Titles link to the individual notes. A note may contain a proof, a conditional c
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [A continuum of alternatives with a smaller counting error, using RH](many-arithmetics-with-one-count.md)
 - [Can you hear a missing prime? Measurements on two collections of woodwind notes](can-you-hear-a-missing-prime.md)
 - [An experiment identifying the building blocks from scale comparisons](reading-the-generators-by-changing-scale.md)
 - [The tensor in the counting errors](the-tensor-in-the-counting-errors.md)
