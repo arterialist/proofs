@@ -17,6 +17,10 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Where the rotations change direction, and a dial for all and only primes](where-the-rotations-change-direction.md)
+- [Recovering all 1,023 changes or nonchanges from rounded frequencies with 152 missing entries](reading-a-thousand-steps-from-zeros.md)
+- [How the same signal hides primes under a different readout](the-raw-readout.md)
+- [Sharp limits on the distance between two nearly optimal answers](how-far-apart-can-two-near-winners-be.md)
 - [Checking every omitted example with two sweeps, tested on pulsar candidates](the-width-of-an-optimal-cutoff.md)
 - [Why one extra error can triple the ambiguity of an optimal cutoff](why-one-extra-error-can-triple-the-ambiguity.md)
 - [How many readings make a wave? Pulse error, tensor interactions and the Poisson law](how-many-readings-make-a-wave.md)

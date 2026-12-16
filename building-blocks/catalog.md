@@ -68,6 +68,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [The width of an optimal cutoff](successor-and-division/the-width-of-an-optimal-cutoff.md) gives a two-sweep leave-one-out calculation and tests it on radio observations. [One extra error](successor-and-division/why-one-extra-error-can-triple-the-ambiguity.md) leads to a proposed limit theorem in which a common unit for two costs produces an observable staircase.
 
+[A single distance built from the zeta zeros](successor-and-division/where-the-rotations-change-direction.md) has corners at exactly the prime powers. A [finite reconstruction](successor-and-division/reading-a-thousand-steps-from-zeros.md) recovers every clock gain from 2 to 1,024 after rounding and deleting frequencies. The [raw readout](successor-and-division/the-raw-readout.md) sees only 63 primes there. [Bounds on near ties and perturbations](successor-and-division/how-far-apart-can-two-near-winners-be.md) separate two kinds of error across a sweep.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
