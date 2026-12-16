@@ -1,0 +1,32 @@
+Apple clang version 21.0.0 (clang-2100.4.1.1)
+Target: arm64-apple-darwin27.2.0
+n 65536 ordinary 6542 retained 2573 copies 6540 largest 5
+N 65536  primes 6542  power events 6635  selected 2573  lower 1924
+band checked, max ratio <= 999997 / 1000000, first event in top reported bin 57977
+summed harmonic lower numerator 8366453126287 / 4294967296, subtract 24
+n 262144 ordinary 23000 retained 5577 copies 23002 largest 7
+N 262144  primes 23000  power events 23150  selected 5577  lower 4693
+band checked, max ratio <= 999997 / 1000000, first event in top reported bin 57977
+summed harmonic lower numerator 20256027013321 / 4294967296, subtract 24
+n 1048576 ordinary 82025 retained 12382 copies 82021 largest 11
+N 1048576  primes 82025  power events 82267  selected 12382  lower 11106
+band checked, max ratio <= 999998 / 1000000, first event in top reported bin 463613
+summed harmonic lower numerator 47801214065634 / 4294967296, subtract 24
+n 4194304 ordinary 295947 retained 27410 copies 295940 largest 17
+N 4194304  primes 295947  power events 296347  selected 27410  lower 25578
+band checked, max ratio <= 1000000 / 1000000, first event in top reported bin 3231187
+summed harmonic lower numerator 109959737845191 / 4294967296, subtract 24
+n 16777216 ordinary 1077871 retained 60235 copies 1077868 largest 29
+N 16777216  primes 1077871  power events 1078555  selected 60235  lower 57701
+band checked, max ratio <= 1000000 / 1000000, first event in top reported bin 3231187
+summed harmonic lower numerator 247925623221283 / 4294967296, subtract 24
+n 67108864 ordinary 3957809 retained 131519 copies 3957805 largest 51
+N 67108864  primes 3957809  power events 3958999  selected 131519  lower 128113
+band checked, max ratio <= 1000000 / 1000000, first event in top reported bin 3231187
+summed harmonic lower numerator 550342361014060 / 4294967296, subtract 24
+n 268435456 ordinary 14630843 retained 285555 copies 14630811 largest 87
+N 268435456  primes 14630843  power events 14632960  selected 285555  lower 280952
+band checked, max ratio <= 1000000 / 1000000, first event in top reported bin 3231187
+summed harmonic lower numerator 1206780665183609 / 4294967296, subtract 24
+N 268435456 primes 14630843 harmonic 280975.52053829 fixed numerator 1206780665183609 lower 280952
+1bdfd0b749fa0bb72bf603683dfd0911a1755cb1c53dfd140de8e45649e1fc67  tagged.txt

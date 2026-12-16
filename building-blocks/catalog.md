@@ -2,6 +2,30 @@
 
 The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff probability, successor/division and phase results to their analytic consumers, with proved and refuted scopes kept explicit.
 
+[The shape of counting and division](successor-and-division/counting-projection-and-tensors.md) starts with a hidden number and remainder clocks. [Prime steps and their products](successor-and-division/prime-steps-and-their-products.md) compares single gains with pairs of gains placed at the product of their positions. The largest recurring discrepancy after normalization measures repeated zeta zeros.
+
+[Prime interactions and random cycles](successor-and-division/prime-interactions-and-random-cycles.md) gives the distribution of the number and sizes of the prime factors that act together in the variance. [Typical fluctuations](successor-and-division/typical-fluctuations-of-prime-counts.md) gives a separate transition in the fraction of this variance seen in the limiting distribution.
+
+[A bound for arbitrary prime deletion](successor-and-division/arbitrary-prime-deletion-floor.md) gives a proposed improvement of the unconditional lower bound for the integer error exponent. It applies even when the decisions are correlated.
+
+[The full range for balanced prime deletion](successor-and-division/equal-prime-counts-different-integer-errors.md) gives the possible exponents $[\alpha/2,\alpha]$ while each running deletion count tracks the same curve to within one prime. It also derives the drift and its cancellation by the half-square correction in a shrinking Gaussian window. [Matched schedules](successor-and-division/matched-prime-schedules.md) give the same range even while fixing the exact density of surviving integers and any finite list of derivatives of the analytic correction. These are research drafts.
+
+[Whole primes with every power included](successor-and-division/whole-primes-all-powers.md) gives an explicit running rule using RH and abc to follow a fractional target, plus a tighter existence argument. [The resulting counts](successor-and-division/whole-prime-spectrum-and-counts.md) can agree in limiting density, all zeros and poles and any prescribed finite set of principal parts while having any sharp error exponent from $\alpha/2$ to $\alpha$. Their narrow Gaussian averages have a common exponent $\alpha-1/2$. These are research drafts.
+
+[After the square correction](successor-and-division/after-the-square-correction.md) separates real powers from rescaled copies of the fluctuations of the primes. [Averaging and absolute values](successor-and-division/averaging-before-and-after-counting.md) shows that the exponent of the mean absolute error equals that of the root mean square in the all-powers construction, and gives the entire range of exponents even with a common limiting density. These are research drafts.
+
+[How many prime directions does counting need?](successor-and-division/how-many-prime-directions.md) asks for the minimum number of independent prime labels reproducing the entire log-LCM record within a specified tolerance. It derives a sharp asymptotic equivalent to RH after an unconditional reduction, and brackets the finite minimum through $2^{28}$ with integer-arithmetic checks. This is a research draft.
+
+[Simple factors in short products](successor-and-division/short-products-and-simple-factors.md) records a proposed computer-assisted argument for lengths three, four and five of Erdős problem 137, using the December 14 powerful progressions manuscript and three finite ideal-lattice searches with logs and candidate verifiers. The full problem remains outside the result.
+
+[Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
+
+[A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
+
+[Counting farther and letting fewer primes survive](successor-and-division/rare-prime-survival-and-rh.md) derives a joint limit of one for an averaged variance from the proved Riemann hypothesis. [Power separation of disjoint blocks with the same prime divisors](successor-and-division/equal-prime-support-and-power-separation.md) gives a proposed deduction of the fixed-length separation variant of Erdős 931 using a recent truncated Vojta theorem as an external input.
+
+[Counting two halves](successor-and-division/two-halves-and-the-riemann-hypothesis.md) gives a finite-inequality criterion equivalent to RH. The [independent deletion theorem](successor-and-division/random-prime-deletion-exponents.md) identifies the almost sure error exponent in terms of the mean and the deletion variances. By RH the power profile attains the half-exponent for every parameter in the open unit interval. The [covariance calculation](successor-and-division/random-prime-deletion-covariance.md) distinguishes averaging over cutoffs from averaging over prime choices.
+
 Results used in the study of prime-counting errors, with their formal verification scope stated individually. No originality or first-formalization claim is made. Throughout, $\gamma$ is the Euler–Mascheroni constant.
 
 The Lean umbrella also imports scalar algebraic models and conditional system interfaces. Names containing `operator`, `Fredholm`, `system`, or `evaluator` do not by themselves construct the corresponding analytic operator or discharge the structure fields. Theorems with an explicit `h_rh`, `sys`, or evaluator argument retain that premise. In the current formal threshold chain, the unconditional cumulative zero-free result reaches height $7.465$; extensions above it require the stated deficit, disparity, surplus, or high-frequency evaluator hypotheses. No complete signed cofactor bound is proved.
