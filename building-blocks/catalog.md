@@ -46,6 +46,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [Why prime roots survive](successor-and-division/why-prime-roots-survive.md) proposes a classification under two hypotheses on the observations. For algebraic generators of bounded degree, sublogarithmic product-count error and matching interior zeros force every remaining label to be an exact root of a distinct ordinary prime, allowing outright deletions. A separate bound on exceptional algebraic labels permits other real generators. This is a proof draft with finite stress tests. The revised Beurling conjecture remains open here.
 
+[How far can you divide a sum?](successor-and-division/how-far-can-you-divide-a-sum.md) gives a proposed solution to a question in Hančl (1996). It uses the truncated Vojta inequality to control the last added reciprocal and handles the lower degrees with common factors. The argument awaits independent review.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
