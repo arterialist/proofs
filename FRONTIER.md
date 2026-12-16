@@ -1,5 +1,7 @@
 # Current RH research status
 
+**17 December 2026 update.** RH has since been proved outside this project. See the [independent checks](https://math.mit.edu/~drew/shortgrh/) and the [December comparison of the proofs](reviews/literature/alpoge-openai-arithmetic-2026-12.md). The historical record below describes what this project's own approach could establish. A missing estimate in that approach is a separate issue. The [new research notes](building-blocks/successor-and-division/README.md) use RH as a theorem.
+
 Updated 24 September 2026. Counting by $n\mapsto n+1$ and multiplicative factorization motivate the arithmetic objects here. The remaining problem is a quantitative bound for their complete signed error. An identity describing that error is not such a bound.
 
 ## Checked results and their scope

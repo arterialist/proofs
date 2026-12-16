@@ -2,6 +2,8 @@
 
 Titles link to the individual notes. A note may contain a proof, a conditional criterion, a counterexample, or an open estimate.
 
+Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-division.pdf) or the [short reading paths](README.md).
+
 - [Coherent mean removal in the actual successor quadrature](actual-coherent-successor-quadrature-refinement.md)
 - [Deleting primes from the integers: the counting error is a sum of ripples](sifted-integers-clock-error-ripples.md)
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)

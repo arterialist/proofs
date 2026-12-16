@@ -4,7 +4,7 @@ Counting moves from $n$ to $n+1$. Factorization describes the same number throug
 
 ## Status
 
-The Riemann hypothesis (RH) is not proved here.
+The Riemann hypothesis (RH) has been proved externally. Andrew Sutherland at MIT reports independent checks of the [shortened Alpöge–Claude proof](https://math.mit.edu/~drew/shortgrh/) and of [OpenAI's extended result](https://math.mit.edu/~drew/erh/). The [December source review](reviews/literature/alpoge-openai-arithmetic-2026-12.md) compares the arguments. This repository's own Lean library has no independent proof of RH. The earlier audits below describe that library.
 
 - **Proved in Lean with no hypotheses.** [UnconditionalResults.lean](formalization/BuildingBlocks/UnconditionalResults.lean) restates every such result in one file. The main ones are that $\zeta(s)\ne0$ for $\mathrm{Re}(s)>1/2$ and $0<\mathrm{Im}(s)\le7.538$, which is a classically known range, and a family of unconditional oscillation theorems for the arithmetic observable $W(x)$ with the exact constants $-1/6$ and $8/9-\gamma/3$.
 - **Conditional.** Every Lean declaration here that concludes RH, or a statement proved equivalent to it, takes a hypothesis. The [conditionality audit](formalization/verification/conditional-audit.md) lists all 370 of them with their hypotheses and finds none without one. Some earlier commit messages describe such theorems as proofs of RH. They are implications.
@@ -12,12 +12,13 @@ The Riemann hypothesis (RH) is not proved here.
 
 ## Start reading
 
+- [What counting learns from division](output/pdf/what-counting-learns-from-division.pdf) is a 20-page illustrated guide. It starts with 7 and 8, then asks how to uncover hidden building blocks from measurements. [Follow the experiments and drafts](building-blocks/successor-and-division/README.md).
 - [Successor and division](building-blocks/successor-and-division/) develops the counting and factorization picture.
 - [Prime distribution](building-blocks/prime-distribution/) studies the resulting sums and prime-counting error. The [coarse-energy criterion](building-blocks/prime-distribution/coarse-energy-rh-criterion.md) states one precise missing bound.
 - [Weil and spectral methods](building-blocks/weil-and-spectral/) studies the complete prime-power form. The [successor-cell theorem](building-blocks/weil-and-spectral/compact-weil-successor-cell-negative-index-density.md) bounds its number of nonpositive directions; it does not establish positivity.
 - [Goldbach and additive pairs](building-blocks/goldbach/) includes an [unconditional signed cofactor bound](building-blocks/goldbach/goldbach-cofactor-subleading-vk-gain.md). Its estimate is separate from the still-open RH-scale prime-error bound.
 - [All subjects](building-blocks/) gives the other routes, including theta functions, geometry, and dynamics.
-- [Current mathematical frontier](FRONTIER.md) records the strongest established bounds and the precise missing estimate.
+- [Earlier project frontier](FRONTIER.md) records the bounds and the missing estimate in the repository's own approach.
 
 ## Repository guide
 

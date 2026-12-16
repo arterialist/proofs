@@ -1,8 +1,20 @@
 # Successor and division
 
-The link between counting by one and multiplicative divisibility.
+Count from 6 to 7. You have just reached a number that no product of earlier whole numbers can make. At 8 you already have the parts, yet you learn something new about division. Knowing a hidden number's remainder on division by every number through 7 still leaves **two** possible remainders on division by 8.
 
 ## Start here
+
+Read [What counting learns from division](../../output/pdf/what-counting-learns-from-division.pdf), a 20-page illustrated guide, or try one of the questions below. The [original intuition](../../ORIGINAL_IDEA.md) predates the [verification of RH](https://math.mit.edu/~drew/shortgrh/).
+
+**What does RH tell us about counting?** At each step, take the logarithm of how many new remainders are possible. Add those gains. RH controls how far this total can wander from the step number. Pages 2–6 explain how this works and why abc asks a different question about a single addition. The [source review](../../reviews/literature/alpoge-openai-arithmetic-2026-12.md) compares the actual proofs.
+
+**Can we recover the rules that produced a count?** Try allowing real numbers as building blocks. [Two lists](the-first-different-integer-count.md) first give different whole-number totals at 42,380,427,149,455. They agree again one step later. This is an exact integer calculation. In a [separate experiment](how-many-times-to-look.md), three carefully chosen readings identify which of 86 known lists made a record. Pages 7–12 cover the examples, the measurement limits and how to use products to recover damaged clues.
+
+**Can this help us measure something real?** Pages 13–15 compare [vibrations in water](recovering-vibrations-from-energy-levels.md) with [recorded woodwind notes](can-you-hear-a-missing-prime.md). Both tests ask whether one observation can be explained by a combination of others. Both have failures. Neither experiment requires RH.
+
+**What remains to be explained?** Pages 16–20 explore [compressing the record of prime powers](how-many-prime-directions.md), [different errors behind similar signals](whole-prime-spectrum-and-counts.md) and [whether zeta zeros repeat](prime-steps-and-their-products.md). The proposed theorems in the new notes await independent review. The checks on finite examples have a narrower scope.
+
+## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
 - [How sampling and corrupted readings limit the range of identifiable primes](the-resolution-of-an-integer-counter.md)

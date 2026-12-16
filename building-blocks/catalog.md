@@ -1,5 +1,7 @@
 # Building blocks
 
+[What counting learns from division](../output/pdf/what-counting-learns-from-division.pdf) introduces the December research on primes, counting and measurement. The [reading paths](successor-and-division/README.md) link the examples, tests and technical arguments.
+
 The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff probability, successor/division and phase results to their analytic consumers, with proved and refuted scopes kept explicit.
 
 [The shape of counting and division](successor-and-division/counting-projection-and-tensors.md) starts with a hidden number and remainder clocks. [Prime steps and their products](successor-and-division/prime-steps-and-their-products.md) compares single gains with pairs of gains placed at the product of their positions. The largest recurring discrepancy after normalization measures repeated zeta zeros.
