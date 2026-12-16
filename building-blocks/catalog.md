@@ -28,6 +28,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [An experiment changing scale](successor-and-division/reading-the-generators-by-changing-scale.md) tests reconstruction of hidden prime replacements and deletions, including calibration failures and two repairs. [The correlation tensor](successor-and-division/the-tensor-in-the-counting-errors.md) factors the prediction into one table per prime and extends the inverse rule to general root indices. [The distribution of errors](successor-and-division/the-size-and-distribution-of-counting-errors.md) gives proposed Gaussian limits and matching oscillation orders for Pavlenkov's family. The data are synthetic and the mathematics is in draft.
 
+[Can you hear a missing prime?](successor-and-division/can-you-hear-a-missing-prime.md) tests two frequency comparisons motivated by arithmetic on real University of Iowa and Philharmonia Orchestra recordings. The low clarinet has a consistent ordering against matched bassoon and oboe notes. Simple alternatives compete on individual notes. The transfer is from divisibility to acoustics and does not require RH.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
