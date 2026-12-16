@@ -5,6 +5,7 @@ The link between counting by one and multiplicative divisibility.
 ## Start here
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [How sampling and corrupted readings limit the range of identifiable primes](the-resolution-of-an-integer-counter.md)
 - [Four fixed or three adaptive readings for 86 explicit possibilities](how-many-times-to-look.md)
 - [How few random readings can work?](how-few-readings-can-work.md)
 - [How one noisy record can reveal the building blocks](one-noisy-record.md)
