@@ -17,7 +17,17 @@ using std::vector;
 using std::string;
 using i64 = std::int64_t;
 using i128 = __int128_t;
+#ifdef FRESH_RANGE
+constexpr int low = 1<<29, high = 1<<30;
+constexpr int curvature_bits = 34;
+constexpr std::uint64_t mask_seed = 2026121703ULL;
+constexpr std::array<int,1> scales{16};
+#else
 constexpr int low = 1<<26, high = 1<<27;
+constexpr int curvature_bits = 42;
+constexpr std::uint64_t mask_seed = 2026121701ULL;
+constexpr std::array<int,3> scales{12,14,16};
+#endif
 constexpr int bins = 17, blocks = 32;
 constexpr double log2_const = 0.693147180559945309417232121458;
 
@@ -57,7 +67,7 @@ struct IntegerPoint {
 };
 
 struct IntegerHull {
-    static constexpr int bits = 42;
+    static constexpr int bits = curvature_bits;
     i64 numerator;
     vector<IntegerPoint> hull;
     explicit IntegerHull(double curvature) {
@@ -108,7 +118,7 @@ void integers(int k) {
     constexpr int start=low/2, stop=high+low/2;
     vector<unsigned char> accept(stop-start+1, 1);
     if (k==0) {
-        std::mt19937_64 engine(2026121701ULL);
+        std::mt19937_64 engine(mask_seed);
         const auto cut=std::uint64_t(std::ldexp(mu,53));
         for (auto& z: accept) z=((engine()>>11)<cut);
     } else {
@@ -119,7 +129,7 @@ void integers(int k) {
                 accept[n-start]=0;
         }
     }
-    for (int j: {12,14,16}) {
+    for (int j: scales) {
         const double L=1<<j;
         IntegerHull h(mu-std::sqrt(va)*std::pow(L,nu-1));
         i64 count=0, sum=0;
@@ -259,8 +269,7 @@ void gaussian(int k, int exponent) {
                 return b.height.since(a.height)*(c.n-b.n)<c.height.since(b.height)*(b.n-a.n);
             });
         }
-        // Append endpoints only after checking the metric window lies inside
-        // actual contacts in both guard regions.
+        // Verify there are actual contacts in both guard regions.
         assert(h.size()>2);
         const double begin=16.*scale, end=48.*scale;
         assert(h[1].n<begin && h[h.size()-2].n>end);

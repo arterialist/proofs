@@ -20,4 +20,14 @@ The expansion $2B(v)=v(\log(1/v)+1-\gamma_{\rm E}-\log(2\pi))+O(v^2)$ as $v\down
 
 Also repeat the squarefree, cubefree and independent-mask comparisons on the new interval. Keep $L=2^{16}$ and use the original primary cutoffs. Use a fresh independent-mask seed, 2026121703. The target is to check whether the primary box ratios still separate the three rules in increasing order from cubefree to squarefree to independent retention, and to report the numerical changes. This comparison does not tune the prime correction.
 
+## Predictions frozen before inspecting the next sample
+
+The [simulations](../../certificates/prime-birth/wave_predictions.csv) give the following values with the finer grid. The program separates the [prediction and measurement commands](../../certificates/prime-birth/wave_next_range.py).
+
+| Log unit | Box ratio | Fine gap-to-box share | Gap ratio |
+| --- | ---: | ---: | ---: |
+| $2^{-10}$ | 3.8205 | 0.5331 | 4.1307 |
+| $2^{-12}$ | 3.8808 | 0.5232 | 4.1735 |
+| $2^{-14}$ | 3.8984 | 0.5211 | 4.2251 |
+
 All results are about finite observations of specific systems. Success would not establish independence of zeta heights or a model for a physical fluid.

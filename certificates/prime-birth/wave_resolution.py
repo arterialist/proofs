@@ -63,43 +63,51 @@ def spectrum(n, exponent):
 
 def gaussian(executable, directory):
     n = 64*(1<<FINE)
-    downsample = 1<<(FINE-COARSE)
     for k in (1, 2, 3):
         nu = 1/(2*k)
         rng = np.random.Generator(np.random.PCG64(SEED+k))
         weights = spectrum(n, 2*nu) if k > 1 else None
-        with ExitStack() as stack:
-            sinks = []
-            for logsize in [FINE, COARSE]:
-                dest = stack.enter_context((directory/f"f{k}_{logsize}.csv").open("wb"))
-                sink = stack.enter_context(subprocess.Popen(
-                    [str(executable), "gaussian", str(k), str(logsize)],
-                    stdin=subprocess.PIPE, stdout=dest))
-                sinks.append(sink)
-            for block in range(REPEATS):
-                if weights is None:
-                    x = rng.standard_normal(n)
-                else:
-                    z = fft.rfft(rng.standard_normal(2*n), workers=4)
-                    z *= weights
-                    x = fft.irfft(z, workers=4, overwrite_x=True)[:n]
-                y = x.reshape(-1, downsample).sum(axis=1) / downsample**nu
-                sinks[0].stdin.write(memoryview(np.ascontiguousarray(x)))
-                sinks[1].stdin.write(memoryview(np.ascontiguousarray(y)))
-                if (block+1) % 8 == 0:
-                    print("Completed k, replicate", k, block+1, flush=True)
-            for sink in sinks:
-                sink.stdin.close()
-                assert sink.wait() == 0
+        gaussian_sample(executable, directory, weights, k, rng, f"f{k}")
 
 
-def build(directory):
+def gaussian_sample(executable, directory, weights, k, rng, label):
+    n = 64*(1<<FINE)
+    downsample = 1<<(FINE-COARSE)
+    nu = 1/(2*k)
+    with ExitStack() as stack:
+        sinks = []
+        for logsize in [FINE, COARSE]:
+            dest = stack.enter_context((directory/f"{label}_{logsize}.csv").open("wb"))
+            sink = stack.enter_context(subprocess.Popen(
+                [str(executable), "gaussian", str(k), str(logsize)],
+                stdin=subprocess.PIPE, stdout=dest))
+            sinks.append(sink)
+        for block in range(REPEATS):
+            if weights is None:
+                x = rng.standard_normal(n)
+            else:
+                z = fft.rfft(rng.standard_normal(2*n), workers=4)
+                z *= weights
+                x = fft.irfft(z, workers=4, overwrite_x=True)[:n]
+            y = x.reshape(-1, downsample).sum(axis=1) / downsample**nu
+            sinks[0].stdin.write(memoryview(np.ascontiguousarray(x)))
+            sinks[1].stdin.write(memoryview(np.ascontiguousarray(y)))
+            if (block+1) % 8 == 0:
+                print("Completed model, replicate", label, block+1, flush=True)
+        for sink in sinks:
+            sink.stdin.close()
+            assert sink.wait() == 0
+
+
+def build(directory, fresh=False):
     cxx = os.environ.get("CXX", "c++")
     executable = directory/"measure"
     subprocess.run([cxx, "-std=c++17", "-O3", "-ffp-contract=off",
+                    *(["-DFRESH_RANGE"] if fresh else []),
                     str(Path(__file__).with_suffix(".cpp")), "-o", str(executable)],
                    check=True)
     return executable
+
 
 def jackknife(a, b):
     top, bottom = a.sum(), b.sum()
@@ -112,6 +120,10 @@ def summary(directory, arithmetic_only=False):
     files = ["int.csv", "pr.csv"]
     if not arithmetic_only:
         files += [f"f{k}_{j}.csv" for k in range(1,4) for j in (FINE, COARSE)]
+    summarize_files(directory, files, "wave_resolution", not arithmetic_only)
+
+
+def summarize_files(directory, files, label, write_blocks=True):
     totals = defaultdict(lambda: np.zeros((17, REPEATS, 5)))
     observed = set()
     raw = []
@@ -125,12 +137,12 @@ def summary(directory, arithmetic_only=False):
                 observed.add((key,i,j))
                 totals[key][j,i] = list(map(float, row[4:]))
                 raw.append(row)
-    if not arithmetic_only:
-        with (directory/"wave_resolution_blocks.csv").open("w", newline="") as f:
+    if write_blocks:
+        with (directory/f"{label}_blocks.csv").open("w", newline="") as f:
             out = csv.writer(f, lineterminator="\n")
             out.writerow(HEADER)
             out.writerows(raw)
-    with (directory/"wave_resolution.csv").open("w", newline="") as f:
+    with (directory/f"{label}.csv").open("w", newline="") as f:
         out = csv.writer(f, lineterminator="\n")
         out.writerow(["model","log2_scale","minus_log2_cutoff","window","gap_sum",
                       "contacts","gaps","boxes","gap_fraction","gap_fraction_jackknife",
