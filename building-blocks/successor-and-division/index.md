@@ -9,6 +9,7 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [How stripping factors of two counts the measurements needed for a staircase](division-and-the-cost-of-a-reading.md)
 - [A staircase on two real microscopes](a-staircase-at-a-second-microscope.md)
 - [Division and the formation of shocks, from repeated prime factors to wave motion](division-and-the-formation-of-shocks.md)
 - [The prime dial at high magnification, conditional on independent zero frequencies](the-prime-dial-at-high-magnification.md)

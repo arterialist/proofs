@@ -78,6 +78,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [Microscope transfer test](successor-and-division/a-staircase-at-a-second-microscope.md) measures automatic step finding on NIST's silicon carbide scans.
 
+[Division and the cost of a reading](successor-and-division/division-and-the-cost-of-a-reading.md) gives the exact worst-case number of noisy probes for a hidden nondecreasing sequence. A single adaptive strategy attains the bound for every budget.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
