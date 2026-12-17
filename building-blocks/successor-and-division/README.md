@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [What corrected the missed-particle and fluctuating-count tests](calibrating-the-blind-count.md)
 - [New predictions for calibrated losses and uncertain population counts](two-predictions-for-imperfect-counts.md)
 - [Why a limited band can reveal an unknown particle count](counting-a-fermion-ring-from-coarse-waves.md)
 - [Where the count failed with missing particles and changing populations](which-kind-of-noise-breaks-the-count.md)
