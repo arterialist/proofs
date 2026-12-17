@@ -69,12 +69,20 @@ def candidates(cell, high=90):
     return angle, A, ijk[sel]
 
 
-def reference_lines(cell, peaks, unres):
+def reference_lines(cell, peaks, unres, modes=None):
     """Score possible assignments to the reference peaks, allowing chance overlaps."""
     a, w, secondary = peaks
     cut = (a > 5.4) & (a < 74) & ~secondary & (w > 0.006)
     a, w = a[cut], w[cut]
     ang, A, _ijk = candidates(cell)
+    if modes is not None:
+        # Count coincident directions only once when their responses agree
+        # throughout the allowed subspace. Keep accidental length ties with
+        # different responses distinct. The original triclinic path is unchanged.
+        A = A @ np.array([components(t) for t in modes]).T
+        combined = np.round(np.column_stack((ang, A)), 8)
+        keep = np.sort(np.unique(combined, axis=0, return_index=True)[1])
+        ang, A = ang[keep], A[keep]
     # candidate shifts derived from wavelength offset and unresolved doublet
     j, k = np.where(abs(a[:, None] - ang[None, :]) < 0.32)
     n = len(a)
@@ -112,7 +120,7 @@ def reference_lines(cell, peaks, unres):
     j = j[ix]
     k = k[ix]
     rel = rel[ix]
-    if len(set(j)) < 7 or np.linalg.matrix_rank(A[k]) < 6:
+    if len(set(j)) < A.shape[1] + 1 or np.linalg.matrix_rank(A[k]) < A.shape[1]:
         raise ValueError("insufficient directions")
     return a[j], w[j], A[k], rel, j, res[ix]
 
