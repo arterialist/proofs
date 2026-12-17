@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [A larger measurement test with 392 targets and 83 cubic controls](when-symmetry-reduces-the-measurement.md)
 - [Can powder scans recover a mineral’s shape change across specimens?](measuring-shape-from-mineral-scans.md)
 - [A follow-up test of extra lines and a shared metric fit after peak overlap](testing-extra-powder-lines.md)
 - [A proposed reconstruction theorem from 20 states in three dimensions](a-finite-measurement-of-crystal-symmetry.md)

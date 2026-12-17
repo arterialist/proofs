@@ -1,0 +1,17 @@
+# When symmetry reduces the measurement
+
+**17 December 2026 · Follow-up before fitting the higher-symmetry scans.** In [the triclinic test](measuring-shape-from-mineral-scans.md) the six-parameter predictions beat copying the reference on 18 of 31 targets. We have seen those results, the basic inventory and names of the larger groups, one monoclinic file header (Acanthite) and a separate calcite example. We have not fitted the new groups. This test uses the same [public RRUFF collection](https://doi.org/10.6084/m9.figshare.31817977.v1). It is an extension across crystal systems in one archive, with no independent measurement of ground truth.
+
+## Prediction
+
+In the crystal's own reference frame the point group can force several of the six shape parameters to agree or to vanish. The natural measurement is then a projection onto the symmetric matrices $D$ satisfying $R D R^T=D$ for the known rotations. If the reported change $D_*$ has that symmetry, replacing any estimate $D$ by its orthogonal projection $P D$ saves exactly $\|D-PD\|_F^2$ in squared error. The reason is the Pythagorean identity. A symmetry known in advance can also be imposed while matching the peaks. This latter choice is what we want to test. It need not beat the simpler projection in noisy data.
+
+Use the same first-ID reference rule within each exact pair of system and mineral name. Omit calcite by name because we used its external example. This leaves 149 monoclinic, 101 orthorhombic, 48 tetragonal and 94 hexagonal targets, **392** cases across 205 groups. Add all 83 cubic targets as a separate control. No anisotropy is possible in the cubic model. Do not score rhombohedral examples, which have just one repeated pair under that label. As before, mask target cell parameters, record all predictions before scoring, count any fallback to copying and report any unparseable pair separately.
+
+## Comparisons
+
+Use the reported system and reference cell to choose the allowed metric changes. Use four independent entries for monoclinic, three for orthorhombic, two each for tetragonal and conventional hexagonal, and one for cubic. This presumes matching axis conventions within a pair. The scans themselves need to supply the changes.
+
+The primary estimate fits in the allowed subspace from the start. Compare it with copying and with a one-parameter fit in the **same** pipeline using the same candidate line assignments, with no directional variation. Also report the earlier direct scalar fit, the earlier full estimate and the orthogonal projection of that full estimate. For the last two we retain the earlier fallback convention. The projected result will also reveal any case where the reported change violates our assumed symmetry. No changes to axis conventions will be made based on score.
+
+We predict lower overall median Frobenius error than copying and the matched one-parameter estimate, and strictly smaller error on a majority of the 392 comparisons against each. Use the same error measure as the [first plan](measuring-shape-from-mineral-scans.md#scoring). Separate these four targets. Report medians and strict wins by system and give each mineral group equal weight in a secondary summary. List the magnitude of changes in scale-free shape, obtained by removing one third of the trace times the identity. Use the 83 cubic controls to test that the two fits in the same pipeline agree. A missed prediction should be retained.
