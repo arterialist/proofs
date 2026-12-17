@@ -124,6 +124,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [Different primes at the same pitch](successor-and-division/a-test-of-the-same-pitch-from-different-primes.md) sets predictions for cancellation among three independent input lists and for products with up to six factors.
 
+[A common effect with no primes in common](successor-and-division/a-common-effect-with-no-primes-in-common.md) reports the prospective test of three product groups, the pass for triples and the failed four-factor prediction, with the complete comparisons through six factors.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
