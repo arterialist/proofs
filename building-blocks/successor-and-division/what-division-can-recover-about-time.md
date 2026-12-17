@@ -118,7 +118,7 @@ All **378** one-lag counts agreed. In 352 of the 378 input sums the value was at
 | Before | 48 | 310 | 366 | 392 | 384 | 400 | 385 | 375 |
 | After | 0 | 0 | 0 | 0 | 52 | 336 | 379 | 363 |
 
-Across all files there were 1,116 directed pairs before and none after at lags of 2 to 8 microseconds. The first populated lag after was 10 microseconds. The [instrument paper](https://iopscience.iop.org/article/10.1088/0004-637X/702/1/791) describes a nominal 10.4 microsecond dead time after overflow pulses. Recorded ticks round time. This table alone does not measure the exact electronic delay or a property of the burst source. The earlier 519 figure used a different question, whether a particular adjacent four-microsecond bin was occupied, with only one fixed alignment.
+Across all files there were 1,116 directed pairs before and none after at lags of 2 to 8 microseconds. The first populated lag after was 10 microseconds. The [Fermi instrument study](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009JA015242) describes a nominal 10.4 microsecond dead time after overflow pulses. Recorded ticks round time. This table alone does not measure the exact electronic delay or a property of the burst source. The earlier 519 figure used a different question, whether a particular adjacent four-microsecond bin was occupied, with only one fixed alignment.
 
 The [complete table](../../certificates/prime-birth/merge_averages.csv) attaches to output lag $j$ the reading at parent $j+1$. The decoder also uses earlier readings. To reproduce with Python 3.10 or later and a C++17 compiler, use assertions and the [NASA archive](https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/bursts/2021/bn211211549/current/).
 

@@ -17,6 +17,9 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [The shortest gap a pair of wide windows can reveal, with a sharp error threshold](the-short-gap-between-wide-windows.md)
+- [A timing prediction on all 14 detectors in a fourth burst](a-fourth-burst-and-a-timing-prediction.md)
+- [The wide-window forecast before reading the fourth burst](predicting-the-recovery-edge.md)
 - [How combining bins recovers directed time gaps and where primes enter](what-division-can-recover-about-time.md)
 - [The shortest fair random delay and its use against periodic disturbances](the-shortest-fair-random-delay.md)
 - [Why positive probabilities cost extra time](why-positive-probabilities-cost-extra-time.md)

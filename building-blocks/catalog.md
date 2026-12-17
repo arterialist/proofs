@@ -100,6 +100,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [What division can recover about time](successor-and-division/what-division-can-recover-about-time.md) shows when averages over shifted bins determine a directed pair histogram. It gives sharp error bounds and recovers all 378 requested lag counts in the three Fermi files, even from eight-bit modular sums in this replay.
 
+[The short gap between wide windows](successor-and-division/the-short-gap-between-wide-windows.md) gives a sharp width and noise threshold for recovering a one-tick lag from shifted window products. In a [fourth burst](successor-and-division/a-fourth-burst-and-a-timing-prediction.md), 448 of 448 counts were recovered. A [prespecified model](successor-and-division/predicting-the-recovery-edge.md) improved on its baseline on all 14 files, but lost on one earlier burst.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
