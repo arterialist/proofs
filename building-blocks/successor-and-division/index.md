@@ -9,6 +9,7 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [A frequency prediction from counting grids in the integer plane](a-frequency-prediction-from-counting-grids.md)
 - [The sign of the remaining triple effect in 24 prime tests](what-the-sixth-moment-got-right.md)
 - [Counting how many frequency combinations disappear at a finite size](which-products-lose-a-common-direction.md)
 - [Forecast for recovering frequencies from forbidden remainders alone](can-remainder-counts-reveal-the-zero-frequencies.md)

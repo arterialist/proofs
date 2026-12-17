@@ -146,6 +146,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [Which products lose a common direction](successor-and-division/which-products-lose-a-common-direction.md) derives a finite unitary matrix formula. A [prospective sixth-moment test](successor-and-division/what-the-sixth-moment-got-right.md) got all 24 signs right using a further heuristic for finite arithmetic gaps.
 
+[A frequency prediction from counting grids](successor-and-division/a-frequency-prediction-from-counting-grids.md) tests whether forbidding squares and cubes changes the observed speed of the same oscillations.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
