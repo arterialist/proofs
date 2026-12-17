@@ -9,6 +9,8 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [How two remainders recover two events, tested on a second gamma-ray burst](how-two-remainders-locate-two-events.md)
+- [Prediction and controls fixed before reading the second burst](a-second-test-of-the-event-counter.md)
 - [Why independent groups could be enough to hide almost every prime](when-almost-every-prime-is-invisible.md)
 - [What a positive visible share would force in the fourth moment](what-four-frequencies-can-tell-us.md)
 - [A stronger bound with no global independence assumption. Over 35% of prime weight stays hidden](how-many-primes-the-raw-dial-skips.md)

@@ -2,7 +2,7 @@
 """Replay weighted and ordinary prefix queries on three Fermi GBM TTE files.
 
 No detector is controlled. This is a simulation from archived event times.
-The parser is specific to three hash-checked FITS files, not general FITS.
+The parser is specific to hash-checked FITS files in the two replays.
 Python 3.10+, standard library only. Run without -O.
 """
 
@@ -26,24 +26,24 @@ f099e0ad9752df71f5e86390114591227c510ddf048452d94cfff592e0f67ce2  glg_tte_n5_bn1
 """.strip().splitlines())}
 
 
-def get_data(directory, name, fetch):
+def get_data(directory, name, fetch, *, base=BASE, digests=DIGESTS):
     path = directory/name
     if not path.is_file() and fetch:
         directory.mkdir(parents=True, exist_ok=True)
-        with urlopen(BASE+name, timeout=90) as response:
+        with urlopen(base+name, timeout=90) as response:
             data = response.read()
-        if sha256(data).hexdigest() != DIGESTS[name]:
+        if sha256(data).hexdigest() != digests[name]:
             raise ValueError(f"Download digest mismatch for {name}")
         with path.open("xb") as f:
             f.write(data)
     data = path.read_bytes()
-    if sha256(data).hexdigest() != DIGESTS[name]:
+    if sha256(data).hexdigest() != digests[name]:
         raise ValueError(f"File digest mismatch for {name}")
     return data
 
 
-def timestamps(raw):
-    # All three have a 5760-byte EVENTS header and the same layouts.
+def timestamps(raw, burst="170817529"):
+    # All six have a 5760-byte EVENTS header and the same layouts.
     start = 14400
     spec = {}
     for i in range(start, 20160, 80):
@@ -52,7 +52,7 @@ def timestamps(raw):
             break
         if card[8:10] == "= ":
             spec[card[:8].strip()] = card[10:].split("/")[0].strip().strip("'").strip()
-    assert spec["EXTNAME"] == "EVENTS" and spec["OBJECT"] == "GRB170817529"
+    assert spec["EXTNAME"] == "EVENTS" and spec["OBJECT"] == "GRB"+burst
     assert spec["TTYPE1"] == "TIME" and spec["TUNIT1"] == "s"
     assert spec["TZERO1"] == spec["TRIGTIME"] and "TSCAL1" not in spec
     assert spec["TFORM1"] == "1D" and spec["TFORM2"] == "1I"
