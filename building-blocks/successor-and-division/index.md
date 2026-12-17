@@ -9,6 +9,8 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Results of a blind count in 64 simulated rings](what-the-blind-ring-reader-counted.md)
+- [Plans for changing counts, a second generator and missing detections](when-the-number-of-particles-changes.md)
 - [A blind particle-counting test with the average and fine detail withheld](a-blind-count-from-low-frequencies.md)
 - [Results of all 15 forecasts from small-prime gap restrictions](what-the-gap-forecasts-got-right.md)
 - [Fifteen forecasts from the small-prime restrictions on possible gaps](a-prediction-from-the-gaps-between-products.md)
