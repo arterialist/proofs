@@ -9,6 +9,8 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [What a one-bit counter learned from 100 held-out microwave sweeps](what-a-bit-reveals-about-loss.md)
+- [Why a wave measurement mistook delay for extra distance](how-far-away-is-the-wall.md)
 - [A predicted wall distance and an 810-bit test on new sweeps](an-810-bit-test-and-a-distance-estimate.md)
 - [Plan to estimate a wall distance before checking the measured geometry](a-distance-prediction-from-a-single-bit.md)
 - [Results of 24 matched tests of reflected signs and sparse readings](what-the-reflected-signs-measured.md)

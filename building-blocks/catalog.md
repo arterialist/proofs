@@ -114,6 +114,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [A wall distance and a loss test](successor-and-division/an-810-bit-test-and-a-distance-estimate.md) records a geometric prediction before reading the target and freezes two binary classifiers after exploring an initial set of sweeps.
 
+[One-bit microwave measurements](successor-and-division/what-a-bit-reveals-about-loss.md) distinguished the two acquisition campaigns on 100 new sweeps using adjacent agreement, versus 98 for the more complex reader. [The wall-distance estimate](successor-and-division/how-far-away-is-the-wall.md) missed its target by 14.8%. The measurements show both a useful distinction and a calibration ambiguity.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
