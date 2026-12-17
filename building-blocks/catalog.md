@@ -130,6 +130,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [What the gap forecasts got right](successor-and-division/what-the-gap-forecasts-got-right.md) compares five predictions. Congruence restrictions won the overall score, though predicting zero won in the four-factor group.
 
+[A blind count from low frequencies](successor-and-division/a-blind-count-from-low-frequencies.md) specifies a simulation with 64 ideal fermion rings and two sensor noise levels.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
