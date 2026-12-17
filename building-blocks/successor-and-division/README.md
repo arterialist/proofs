@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [A test of predicting the whole integer trace, including the peaks that missed](can-the-waves-reconstruct-the-grid.md)
 - [Why the same zero appears at different speeds in every dimension](the-same-zero-in-every-dimension.md)
 - [Exact grid counts through 65,659,969 and the failed fourth-dimension target](what-the-integer-grids-revealed.md)
 - [Changing the number of dimensions, with only integer counts as input](a-spectrum-from-integer-lattice-counts.md)
