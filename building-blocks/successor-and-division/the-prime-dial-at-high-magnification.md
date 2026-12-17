@@ -4,6 +4,8 @@
 
 **LI.** The positive ordinates $\gamma_j$ of the nontrivial zeta zeros, listed with multiplicity, are linearly independent over the rationals. In particular this assumes simplicity. We have no proof of LI. For the role of this assumption in Gaussian limits for counts in several short intervals see [Sun-Kai Leung](https://arxiv.org/abs/2401.04000). Here we study a continuous integrated profile and a nonlinear measurement of it. The results below are not consequences of RH alone.
 
+For visibility alone, [independent groups](when-almost-every-prime-is-invisible.md) or [a small weighted count of four-term relations](what-four-frequencies-can-tell-us.md) suffice. Neither condition has been verified. The Brownian approximation in this note still uses LI.
+
 ## 1. Two different questions about seeing a prime
 
 The [distance signal](where-the-rotations-change-direction.md) has a corner at the logarithm of every prime power. A quadratic penalty selects some of them. Under LI we obtain two seemingly opposite conclusions for the raw dial.
