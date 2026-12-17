@@ -9,6 +9,7 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [A prediction that 91 small grids determine the symmetry counts at every size](which-small-grids-determine-the-rest.md)
 - [A proposed sharp bound on how long a difference can stay hidden from joint tests](how-many-joint-tests-are-necessary.md)
 - [Networks with matching lower moments, and the best accuracy for binary return probes](networks-that-need-higher-moments.md)
 - [Two decay spectra agree, but two local readings distinguish the circuits](distinguishing-two-electrical-networks.md)
