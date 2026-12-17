@@ -94,6 +94,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [A test of time direction](successor-and-division/a-test-of-time-direction-in-detector-records.md) — A [specified test](successor-and-division/can-we-tell-which-way-the-recording-runs.md) on three Fermi files identifies an energy channel with a known long recovery and the direction of recording using anonymous bins. The same data exposed a [capacity failure and a response using wrap counts](successor-and-division/when-the-counter-fills-up.md).
 
+[When fair observation counts are primes](successor-and-division/when-fair-observation-counts-are-primes.md) — Require each circular interval on every clock through D to receive its floor or ceiling share of common observations. For D at least six, among sample counts from two through D this selects exactly the primes above D/2. The log-weight error bound is equivalent to RH. A second-moment congruence makes exact observation spans exponential.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

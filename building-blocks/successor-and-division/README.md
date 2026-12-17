@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Why only primes can give a fair common schedule, and what the waiting time costs](when-fair-observation-counts-are-primes.md)
 - [Identifying the detector channel and time direction after hiding the labels](a-test-of-time-direction-in-detector-records.md)
 - [How we specified the third burst test before reading the files](can-we-tell-which-way-the-recording-runs.md)
 - [When a capacity of 128 fails and how to count wraps](when-the-counter-fills-up.md)
