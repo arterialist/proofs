@@ -17,6 +17,8 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Results of 24 matched tests of reflected signs and sparse readings](what-the-reflected-signs-measured.md)
+- [A laboratory test plan for one-bit measurements in a microwave cavity](a-test-on-microwave-reflections.md)
 - [Why a curve of correlation power is equivalent to pair correlation of zeta zeros](zero-spacings-and-the-power-of-bends.md)
 - [Testing the same conjecture from a single recording of signs](reflecting-a-one-bit-recording.md)
 - [How many bend signs a sparse test needs](how-many-bits-to-test-zero-statistics.md)
