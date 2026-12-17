@@ -86,6 +86,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 [Planning the second scan](successor-and-division/what-the-next-scan-can-settle.md) gives exact uncertainty bounds before a new measurement. A [simulation with NIST profile shapes](successor-and-division/choosing-the-second-scan.md) tests the limits of sharper probes.
 
+[Multiscale visibility](successor-and-division/how-many-primes-the-raw-dial-skips.md) improves the certified lower bound for hidden logarithmic prime weight to 35% with a rational polynomial and interval arithmetic.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

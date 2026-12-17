@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [A stronger bound with no global independence assumption. Over 35% of prime weight stays hidden](how-many-primes-the-raw-dial-skips.md)
 - [How much uncertainty can another scan remove?](what-the-next-scan-can-settle.md)
 - [The minimum number of simulated rescans on two microscope profiles](choosing-the-second-scan.md)
 - [Reading sparse events and replaying 872,114 Fermi timestamps](an-instrument-for-sparse-events.md)

@@ -2,6 +2,8 @@
 
 **17 December 2026 · Proposed bounds and two interval checks.** Input from [Suzuki](https://arxiv.org/pdf/2206.03682#page=1) and the [externally checked RH](https://math.mit.edu/~drew/shortgrh/). The bounds here use no global independence conjecture for the zeros. The arguments and software are drafts for independent review.
 
+A [test at five distances](how-many-primes-the-raw-dial-skips.md) improves the 15% and 57.5% bounds below to 35% and 67.5% respectively. This page gives the shorter single-scale proof and the finite count.
+
 ## 1. The same signal, two instruments
 
 A point on a curve can be a corner and still never be the best choice for a tilted ruler resting on the curve. This happens to primes.
