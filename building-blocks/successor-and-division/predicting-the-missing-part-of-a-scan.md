@@ -1,0 +1,15 @@
+# Predicting the missing part of a scan
+
+**17 December 2026 · New test on previously studied specimens.** In the [392-pair symmetry comparison](when-symmetry-reduces-the-measurement.md) both the estimates and the laboratory cell labels drew on the full scans. A more direct question is whether the model can predict an actual part of the measurement after it is hidden. This is a test of transfer across angles, not a second independent set of specimens.
+
+## What will be hidden?
+
+Use the same 392 targets and 83 controls. Give the fit the reference specimen's scan and cell, and only the new specimen's readings up to $44^\circ$ in $2\theta$. Withhold the rest of that scan. No reported target cell parameters are used, even in scoring. Predict high-angle locations for peaks present in the reference at $48^\circ$ through $73^\circ$. Extract new-specimen comparison peaks on a separate interval $45^\circ$ through $77^\circ$. Use the same nominal copper radiation model and line-finding function as in the earlier fit. All development and predictions previously made using the whole records remain disclosed. No whole-scan estimates enter this test.
+
+For the primary comparison, use the middle of the three previously specified settings for handling unresolved doublets and residual error. Fit the same two models to the low-angle data, saving their displacement estimates as well. For each plausible high-angle reference assignment predict the line location by applying the fitted displacement and linearized Bragg shift. Compare with an unchanged scan and with a common metric scaling plus displacement. Use the same assignments and reference weights for all models. When there are several plausible directions for a line, distribute the weight rather than adding weight. Freeze a digest of the forecasts before scoring.
+
+## Score
+
+For each predicted position let $r$ be the distance in degrees to the closest detected target peak. Give it a score $\exp(-r^2/(2\cdot0.04^2))$. Average across assigned reference lines with weights proportional to the square root of their reference prominences. Report as a second measure the weighted fraction with a peak within $0.05^\circ$. Higher is better. The score rewards correct locations. It does not test the prediction of intensities, peaks absent in the reference, or unique indexing. A crowded target can receive a high score by chance, so the **paired** comparison is essential.
+
+Retain the whole case count. With no reference assignments or no detectable target peaks give all methods zero. A failed low-angle fit falls back to copying for both fits. For the four noncubic systems together I predict a positive median paired score gain over copying and over common scaling. I also predict a higher score than common scaling in more than half of all 392 comparisons. Keep the cubic outputs as an equality control. Report gains by system and by mineral group. A transfer gain would demonstrate predictive value within this collection at the chosen angular resolution. It would not establish that a shorter scan is adequate for a laboratory decision.

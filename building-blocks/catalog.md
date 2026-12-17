@@ -180,6 +180,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [When symmetry reduces the measurement](successor-and-division/when-symmetry-reduces-the-measurement.md) specifies a comparison across four more crystal systems and a cubic control in the same mineral archive.
 
+[Predicting withheld diffraction angles](successor-and-division/predicting-the-missing-part-of-a-scan.md) tests transfer from low to high angles within specimens that have already been studied.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
