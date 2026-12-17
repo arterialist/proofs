@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Results of all 15 forecasts from small-prime gap restrictions](what-the-gap-forecasts-got-right.md)
 - [Fifteen forecasts from the small-prime restrictions on possible gaps](a-prediction-from-the-gaps-between-products.md)
 - [The common effect in three groups with no primes in common and the four-factor miss](a-common-effect-with-no-primes-in-common.md)
 - [Predictions for disjoint sets of primes and for three to six factors](a-test-of-the-same-pitch-from-different-primes.md)

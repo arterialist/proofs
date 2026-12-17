@@ -51,9 +51,9 @@ def target(k, a, b, height, n):
     return var, value(np.array(1.)), alt
 
 
-def bands(k, a, b, height, var):
+def bands(a, b, height, var, split):
     lim = log(height/(2*pi))
-    end = ceil(np.exp(lim*(b+(.26 if k == 2 else 0))))
+    end = ceil(np.exp(lim*(b+(.26 if split else 0))))
     good = np.ones(end+1, bool)
     good[:2] = False
     for p in range(2, isqrt(end)+1):
@@ -66,12 +66,12 @@ def bands(k, a, b, height, var):
         active = (u > a+h) & (u < b+h)
         p = primes[active]
         c = u[active]*shape(u[active]-h, a, b)/np.sqrt(p)
-        v = var if k == 2 else np.sum(c*c)
+        v = var if split else np.sum(c*c)
         assert len(p) and v > 0
         return p, c/np.sqrt(v)
 
     data = [[band(0)]]
-    if k == 2:
+    if split:
         data.extend([band(-h), band(h)] for h in (.13, .26))
         total = np.concatenate([p for row in data for p, _ in row])
         assert len(np.unique(total)) == len(total)
@@ -111,13 +111,13 @@ def direct_time(k, height, data):
     return result
 
 
-def evaluate(table, exe, k, a, b, j):
+def evaluate(table, exe, k, a, b, j, *, shifted_pairs=True):
     height = 2**j
     v1 = np.array(target(k, a, b, height, 2**15))
     v2 = np.array(target(k, a, b, height, 2**16))
     assert np.max(abs(v1-v2)) < 1e-8
     var, theory, adjusted = v2
-    data = bands(k, a, b, height, var)
+    data = bands(a, b, height, var, k == 2 and shifted_pairs)
     groups = len(data)
     args = [f"{groups} {height}"]
     counts = []
@@ -163,7 +163,7 @@ def evaluate(table, exe, k, a, b, j):
     assert next(lines, None) is None
     print(k, j, "products", counts, "measured", matrix, "predicted", theory,
           "adjusted", adjusted, file=sys.stderr)
-    if k == 2:
+    if groups > 1:
         print("eigenvalues", np.linalg.eigvalsh(matrix), file=sys.stderr)
     sys.stdout.flush()
 
