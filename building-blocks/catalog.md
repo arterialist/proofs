@@ -134,6 +134,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [A blind simulated ring reader](successor-and-division/what-the-blind-ring-reader-counted.md) recovered 64 of 64 fixed counts at 8,192 snapshots in both tested sensor conditions. A [new protocol](successor-and-division/when-the-number-of-particles-changes.md) adds mixtures, independent sampling code and dropped particles.
 
+[Counting a fermion ring from coarse waves](successor-and-division/counting-a-fermion-ring-from-coarse-waves.md) derives a proposed logarithmic snapshot bound and an inversion for fluctuating counts. [The independent model tests](successor-and-division/which-kind-of-noise-breaks-the-count.md) passed for fixed counts with additive read noise but expose sensitivity to missed particles and finite errors in probability estimation.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
