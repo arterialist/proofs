@@ -98,6 +98,8 @@ The [arithmetic subject index](arithmetic-subject-index.md) links the cutoff pro
 
 The [shortest fair random delay](successor-and-division/the-shortest-fair-random-delay.md) is a problem about removing periodic bias. Exact minimum spans through 230, a [strict penalty for positive weights](successor-and-division/why-positive-probabilities-cost-extra-time.md) using zeta oscillations and a [constructive upper bound](successor-and-division/building-a-short-random-delay.md) are available for review.
 
+[What division can recover about time](successor-and-division/what-division-can-recover-about-time.md) shows when averages over shifted bins determine a directed pair histogram. It gives sharp error bounds and recovers all 378 requested lag counts in the three Fermi files, even from eight-bit modular sums in this replay.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

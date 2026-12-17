@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [How combining bins recovers directed time gaps and where primes enter](what-division-can-recover-about-time.md)
 - [The shortest fair random delay and its use against periodic disturbances](the-shortest-fair-random-delay.md)
 - [Why positive probabilities cost extra time](why-positive-probabilities-cost-extra-time.md)
 - [Building a short random delay for every clock limit](building-a-short-random-delay.md)
