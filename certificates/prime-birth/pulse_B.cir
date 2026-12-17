@@ -1,0 +1,54 @@
+Network B - finite pulses, loaded nodes and center capacitance
+* Seven independent tests. Run with ngspice -b.
+.options reltol=1e-9 abstol=1e-13 vntol=1e-10
+.subckt net p1 p2 p3 p4 p5 p6 p7
+Ccenter center 0 10n
+R1 p1 center 1k
+C1 p1 0 1u
+Rload1 p1 0 1meg
+R2 p2 center 1k
+C2 p2 0 1u
+Rload2 p2 0 1meg
+R3 p3 center 1k
+C3 p3 0 1u
+Rload3 p3 0 1meg
+R4 p4 center 1k
+C4 p4 0 1u
+Rload4 p4 0 1meg
+R5 p5 center 1k
+C5 p5 0 1u
+Rload5 p5 0 1meg
+R6 p6 center 1k
+C6 p6 0 1u
+Rload6 p6 0 1meg
+R7 p7 center 1k
+C7 p7 0 1u
+Rload7 p7 0 1meg
+R8 p1 p2 1k
+R9 p3 p4 1k
+R10 p1 p2 1k
+R11 p5 p6 1k
+.ends net
+X1 d1v1 d1v2 d1v3 d1v4 d1v5 d1v6 d1v7 net
+I1 0 d1v1 PULSE(0 0.0101010101010101 1u 1u 1u 98u 2m)
+X2 d2v1 d2v2 d2v3 d2v4 d2v5 d2v6 d2v7 net
+I2 0 d2v2 PULSE(0 0.0101010101010101 1u 1u 1u 98u 2m)
+X3 d3v1 d3v2 d3v3 d3v4 d3v5 d3v6 d3v7 net
+I3 0 d3v3 PULSE(0 0.0101010101010101 1u 1u 1u 98u 2m)
+X4 d4v1 d4v2 d4v3 d4v4 d4v5 d4v6 d4v7 net
+I4 0 d4v4 PULSE(0 0.0101010101010101 1u 1u 1u 98u 2m)
+X5 d5v1 d5v2 d5v3 d5v4 d5v5 d5v6 d5v7 net
+I5 0 d5v5 PULSE(0 0.0101010101010101 1u 1u 1u 98u 2m)
+X6 d6v1 d6v2 d6v3 d6v4 d6v5 d6v6 d6v7 net
+I6 0 d6v6 PULSE(0 0.0101010101010101 1u 1u 1u 98u 2m)
+X7 d7v1 d7v2 d7v3 d7v4 d7v5 d7v6 d7v7 net
+I7 0 d7v7 PULSE(0 0.0101010101010101 1u 1u 1u 98u 2m)
+.tran 0.25u 770u 0 0.25u
+.meas tran local_1 FIND v(d1v1) AT=0.7441471805599453m
+.meas tran local_2 FIND v(d2v2) AT=0.7441471805599453m
+.meas tran local_3 FIND v(d3v3) AT=0.7441471805599453m
+.meas tran local_4 FIND v(d4v4) AT=0.7441471805599453m
+.meas tran local_5 FIND v(d5v5) AT=0.7441471805599453m
+.meas tran local_6 FIND v(d6v6) AT=0.7441471805599453m
+.meas tran local_7 FIND v(d7v7) AT=0.7441471805599453m
+.end

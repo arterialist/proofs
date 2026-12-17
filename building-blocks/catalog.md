@@ -164,6 +164,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [Two readings on seven capacitors](successor-and-division/two-readings-on-seven-capacitors.md) sets an advance test of whether a local response distinguishes two networks with the same decay rates.
 
+[A pair of electrical networks](successor-and-division/distinguishing-two-electrical-networks.md) with identical ideal decay rates differs in [the second moment of its local returns](successor-and-division/what-a-pair-of-returns-reveals.md). The simulation includes [a bound on component and measurement error](successor-and-division/a-voltage-error-bound.md).
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

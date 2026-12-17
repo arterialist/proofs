@@ -1,0 +1,39 @@
+Network F - seven independent copies, one initial condition per copy
+* Run with ngspice -b. No connection between copies except ground.
+.options reltol=1e-9 abstol=1e-13 vntol=1e-10
+.subckt net p1 p2 p3 p4 p5 p6 p7 params: u1=0 u2=0 u3=0 u4=0 u5=0 u6=0 u7=0
+R1 p1 center 1k
+C1 p1 0 1u IC={u1}
+R2 p2 center 1k
+C2 p2 0 1u IC={u2}
+R3 p3 center 1k
+C3 p3 0 1u IC={u3}
+R4 p4 center 1k
+C4 p4 0 1u IC={u4}
+R5 p5 center 1k
+C5 p5 0 1u IC={u5}
+R6 p6 center 1k
+C6 p6 0 1u IC={u6}
+R7 p7 center 1k
+C7 p7 0 1u IC={u7}
+R8 p1 p2 1k
+R9 p3 p4 1k
+R10 p1 p3 1k
+R11 p2 p4 1k
+.ends net
+X1 d1v1 d1v2 d1v3 d1v4 d1v5 d1v6 d1v7 net u1=1
+X2 d2v1 d2v2 d2v3 d2v4 d2v5 d2v6 d2v7 net u2=1
+X3 d3v1 d3v2 d3v3 d3v4 d3v5 d3v6 d3v7 net u3=1
+X4 d4v1 d4v2 d4v3 d4v4 d4v5 d4v6 d4v7 net u4=1
+X5 d5v1 d5v2 d5v3 d5v4 d5v5 d5v6 d5v7 net u5=1
+X6 d6v1 d6v2 d6v3 d6v4 d6v5 d6v6 d6v7 net u6=1
+X7 d7v1 d7v2 d7v3 d7v4 d7v5 d7v6 d7v7 net u7=1
+.tran 0.25u 710u 0 0.25u uic
+.meas tran local_1 FIND v(d1v1) AT=693.1471805599453u
+.meas tran local_2 FIND v(d2v2) AT=693.1471805599453u
+.meas tran local_3 FIND v(d3v3) AT=693.1471805599453u
+.meas tran local_4 FIND v(d4v4) AT=693.1471805599453u
+.meas tran local_5 FIND v(d5v5) AT=693.1471805599453u
+.meas tran local_6 FIND v(d6v6) AT=693.1471805599453u
+.meas tran local_7 FIND v(d7v7) AT=693.1471805599453u
+.end

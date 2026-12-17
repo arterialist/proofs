@@ -17,6 +17,9 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Two decay spectra agree, but two local readings distinguish the circuits](distinguishing-two-electrical-networks.md)
+- [A tensor measurement that hears a triple product in the local return](what-a-pair-of-returns-reveals.md)
+- [Voltage error bounds for the initial-voltage and finite-pulse tests](a-voltage-error-bound.md)
 - [Two capacitor networks with identical decay rates and a local measurement forecast](two-readings-on-seven-capacitors.md)
 - [A one-shape difference at every doubled odd prime, and a growth criterion for RH](when-two-crystals-differ-by-one.md)
 - [A crystal-cell calculator and checks against rotations and published tables](what-the-crystal-rotations-kept.md)
