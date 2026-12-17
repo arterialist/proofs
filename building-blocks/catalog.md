@@ -190,6 +190,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [Grating comparison](successor-and-division/a-grating-control-for-the-detector.md) tests how much of the binary mask result depends on small divisors.
 
+[The brightest prime waves](successor-and-division/which-part-of-the-light-is-predictable.md) and [the fainter half](successor-and-division/what-the-fainter-half-still-hides.md) relate prime pairs to a band of zeta zeros. The [numerical test](successor-and-division/the-brightest-peaks-in-the-data.md), [one-bit measurement rule](successor-and-division/measuring-overlap-with-a-brightness-threshold.md), [binary test](successor-and-division/the-one-bit-diffraction-test.md) and [grating controls](successor-and-division/how-ordinary-gratings-compared.md) separate the gain at a high threshold from a competing detector that can also see faint light. [Partial sieving](successor-and-division/how-much-light-survives-a-partial-sieve.md) leads to the Dickman curve from the quantum ring, with a [finite-size comparison plan](successor-and-division/two-experiments-and-the-largest-allowed-part.md).
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

@@ -17,6 +17,14 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [The distribution of the brightest prime waves and the half-power law](which-part-of-the-light-is-predictable.md)
+- [Reading gaps from a band of zeros and the remaining difficulty for twin primes](what-the-fainter-half-still-hides.md)
+- [What the zero table and the prime brightness measurements gave](the-brightest-peaks-in-the-data.md)
+- [Estimating the overlap of waves from thresholded pictures](measuring-overlap-with-a-brightness-threshold.md)
+- [The one-bit test on nine input fields](the-one-bit-diffraction-test.md)
+- [Ordinary gratings and patterns containing many composites](how-ordinary-gratings-compared.md)
+- [The same limiting curve in a sieve, light pattern and quantum ring](how-much-light-survives-a-partial-sieve.md)
+- [A test of the correction for finite sizes in that comparison](two-experiments-and-the-largest-allowed-part.md)
 - [A stronger detector control using ordinary gratings and partially sifted openings](a-grating-control-for-the-detector.md)
 - [Testing binary prime openings against a random pattern and a lower threshold](can-an-on-off-detector-measure-wave-power.md)
 - [Testing the predicted brightness of a spectrum made from zeta zeros](what-the-brightest-prime-waves-should-do.md)
