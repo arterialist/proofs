@@ -118,6 +118,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [All local spacings from short prime sums](successor-and-division/all-local-spacings-from-short-prime-sums.md) proposes a GUE equivalence using only primes below a fixed power just above one half, with the higher interactions retained. It uses [a half-band inverse problem](successor-and-division/the-half-band-for-point-patterns.md) and admits [a one-bit observation formulation](successor-and-division/all-local-spacings-from-one-bit-observations.md). The required statistical limit remains conjectural.
 
+[Local frequency tests](successor-and-division/what-the-local-frequency-filters-could-read.md) compare bend signs, zeta zeros, prime powers, ordinary primes and a sine-process determinant at four resolutions. The [prime-product test plan](successor-and-division/a-test-of-close-prime-products.md) sets a fourth-moment comparison with independent phases.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
