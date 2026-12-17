@@ -158,6 +158,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [Crystal supercell forecast](successor-and-division/a-symmetry-prediction-for-crystal-cells.md) sets a test of which parent rotations a candidate supercell keeps, even when totals agree.
 
+[A residue expansion of the lattice count](successor-and-division/an-exact-expansion-of-the-grid-count.md) specifies the limiting prescription, [a short reconstruction](successor-and-division/the-waves-predicted-the-misses-too.md) reproduces the peak misses, and [a separate numerical inversion](successor-and-division/far-beyond-the-last-grid.md) checks the predicted recovery in four dimensions.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

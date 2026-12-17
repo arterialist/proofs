@@ -17,6 +17,9 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [An exact expansion of the grid signal, including its smooth correction](an-exact-expansion-of-the-grid-count.md)
+- [How the zero waves reproduced all 30 peaks, including the misses](the-waves-predicted-the-misses-too.md)
+- [Why a longer measurement in four dimensions shows nine of the first ten waves](far-beyond-the-last-grid.md)
 - [Do equal crystal cell counts hide different symmetries? A prediction](a-symmetry-prediction-for-crystal-cells.md)
 - [How local remainders and spacing rules lead to the zero waves](from-forbidden-remainders-to-waves.md)
 - [The two-thirds frequency shift and three spurious peaks](what-the-remainder-frequencies-showed.md)
