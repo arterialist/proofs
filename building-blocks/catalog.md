@@ -112,6 +112,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [A distance prediction from a single bit](successor-and-division/a-distance-prediction-from-a-single-bit.md) fixes a frequency-domain measurement and a geometric target for a short reflected wave in a microwave cavity.
 
+[A wall distance and a loss test](successor-and-division/an-810-bit-test-and-a-distance-estimate.md) records a geometric prediction before reading the target and freezes two binary classifiers after exploring an initial set of sweeps.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

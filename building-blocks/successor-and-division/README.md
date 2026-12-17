@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [A predicted wall distance and an 810-bit test on new sweeps](an-810-bit-test-and-a-distance-estimate.md)
 - [Plan to estimate a wall distance before checking the measured geometry](a-distance-prediction-from-a-single-bit.md)
 - [Results of 24 matched tests of reflected signs and sparse readings](what-the-reflected-signs-measured.md)
 - [A laboratory test plan for one-bit measurements in a microwave cavity](a-test-on-microwave-reflections.md)
