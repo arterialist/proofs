@@ -9,6 +9,7 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Two capacitor networks with identical decay rates and a local measurement forecast](two-readings-on-seven-capacitors.md)
 - [A one-shape difference at every doubled odd prime, and a growth criterion for RH](when-two-crystals-differ-by-one.md)
 - [A crystal-cell calculator and checks against rotations and published tables](what-the-crystal-rotations-kept.md)
 - [Exact counts by retained rotation group for all three cubic parents](counting-crystal-cells-by-symmetry.md)
