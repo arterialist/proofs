@@ -188,6 +188,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [A binary mask test](successor-and-division/can-an-on-off-detector-measure-wave-power.md) asks whether the fraction of bright directions can measure energy and overlap without retaining the intensity values.
 
+[Grating comparison](successor-and-division/a-grating-control-for-the-detector.md) tests how much of the binary mask result depends on small divisors.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
