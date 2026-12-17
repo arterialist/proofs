@@ -9,6 +9,7 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Predictions for disjoint sets of primes and for three to six factors](a-test-of-the-same-pitch-from-different-primes.md)
 - [How far prime pairs fell below the independent prediction](when-two-prime-products-nearly-agree.md)
 - [The first departure from independent phases for products of any length](what-changes-at-each-product-length.md)
 - [The binary reader versus direct calculations from zeros and primes](what-the-local-frequency-filters-could-read.md)
