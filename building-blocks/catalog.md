@@ -110,6 +110,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [What the reflected signs measured](successor-and-division/what-the-reflected-signs-measured.md) compares one-bit views of actual and scrambled zeta frequencies. All 24 pairs were ordered as predicted at the main setting, with 22 correct from a sparse subset. Long windows exposed substantial finite-size error. A [separate laboratory test plan](successor-and-division/a-test-on-microwave-reflections.md) specifies a transfer to measured microwave sweeps.
 
+[A distance prediction from a single bit](successor-and-division/a-distance-prediction-from-a-single-bit.md) fixes a frequency-domain measurement and a geometric target for a short reflected wave in a microwave cavity.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
