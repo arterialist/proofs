@@ -176,6 +176,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [Extra lines in powder measurements](successor-and-division/testing-extra-powder-lines.md) sets a follow-up to the failed broad-line centroid experiment, with an equal-exposure comparison.
 
+[Measurements on minerals](successor-and-division/measuring-shape-from-mineral-scans.md) specifies a held-out comparison of six reciprocal metric components with copying a reference cell and estimating a single uniform change.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
