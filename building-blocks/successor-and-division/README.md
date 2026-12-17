@@ -17,6 +17,8 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [How far prime pairs fell below the independent prediction](when-two-prime-products-nearly-agree.md)
+- [The first departure from independent phases for products of any length](what-changes-at-each-product-length.md)
 - [The binary reader versus direct calculations from zeros and primes](what-the-local-frequency-filters-could-read.md)
 - [Advance test of what changes when different prime products nearly agree](a-test-of-close-prime-products.md)
 - [A proposed equivalence of all local zeta statistics to short sums over ordinary primes](all-local-spacings-from-short-prime-sums.md)

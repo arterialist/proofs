@@ -120,6 +120,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [Local frequency tests](successor-and-division/what-the-local-frequency-filters-could-read.md) compare bend signs, zeta zeros, prime powers, ordinary primes and a sine-process determinant at four resolutions. The [prime-product test plan](successor-and-division/a-test-of-close-prime-products.md) sets a fourth-moment comparison with independent phases.
 
+[When two prime products nearly agree](successor-and-division/when-two-prime-products-nearly-agree.md) gives a prospective fourth-moment test with a measured deficit of 0.221783 at the largest height. [The calculation for any product length](successor-and-division/what-changes-at-each-product-length.md) separates a direct factorization argument from the additional GUE prediction of a rank-one correction at each total frequency.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
