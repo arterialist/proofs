@@ -136,6 +136,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [Counting a fermion ring from coarse waves](successor-and-division/counting-a-fermion-ring-from-coarse-waves.md) derives a proposed logarithmic snapshot bound and an inversion for fluctuating counts. [The independent model tests](successor-and-division/which-kind-of-noise-breaks-the-count.md) passed for fixed counts with additive read noise but expose sensitivity to missed particles and finite errors in probability estimation.
 
+[Two predictions for imperfect counts](successor-and-division/two-predictions-for-imperfect-counts.md) specifies new samples before testing a loss-aware energy model and a probability constraint.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

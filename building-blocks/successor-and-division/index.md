@@ -9,6 +9,7 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [New predictions for calibrated losses and uncertain population counts](two-predictions-for-imperfect-counts.md)
 - [Why a limited band can reveal an unknown particle count](counting-a-fermion-ring-from-coarse-waves.md)
 - [Where the count failed with missing particles and changing populations](which-kind-of-noise-breaks-the-count.md)
 - [Results of a blind count in 64 simulated rings](what-the-blind-ring-reader-counted.md)
