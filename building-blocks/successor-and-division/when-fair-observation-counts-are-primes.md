@@ -111,7 +111,7 @@ For the upper bound reduce every time modulo $L$. The prime number theorem alrea
 
 ## 5. Limits, alternatives and checks
 
-If clocks can be offset separately, simply place the $j$th point at $\lfloor jk/n\rfloor$ on clock $k$. This always achieves balance with no need for a common set of times. If the aim is fairness **in expectation** across repeated trials, a different construction gives polynomial spans for one common random delay. Neither relaxation forces the prime restriction in (2). We have no evidence that an instrument should incur the exponential waiting cost when it does not need the exact common schedule.
+If clocks can be offset separately, simply place the $j$th point at $\lfloor jk/n\rfloor$ on clock $k$. This always achieves balance with no need for a common set of times. If the aim is fairness **in expectation** across repeated trials, [a different construction](the-shortest-fair-random-delay.md) gives polynomial spans for one common random delay. Neither relaxation forces the prime restriction in (2). We have no evidence that an instrument should incur the exponential waiting cost when it does not need the exact common schedule.
 
 The [Python checker](../../certificates/prime-birth/balanced_clocks.py) tested $1\le D\le14$ and $1\le n\le80$. It produced witnesses for 591 pairs. For each of the other 529 it found two clocks for which exhaustive enumeration of all fair single-clock histograms gave incompatible projections. That calculation checks every arc directly. It also tested the prime formulation on 32,630 pairs through $D=256$.
 
