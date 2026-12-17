@@ -17,6 +17,9 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [A proposed reconstruction theorem from 20 states in three dimensions](a-finite-measurement-of-crystal-symmetry.md)
+- [Supercell counts across all 73 arithmetic crystal classes](testing-all-crystal-classes.md)
+- [An eight-site crystal with only inversion left, including coordinates](a-single-substitution-in-a-cubic-crystal.md)
 - [A test of six shape measurements from a single radial diffraction profile](a-powder-test-with-six-peaks.md)
 - [A prediction that 91 small grids determine the symmetry counts at every size](which-small-grids-determine-the-rest.md)
 - [A proposed sharp bound on how long a difference can stay hidden from joint tests](how-many-joint-tests-are-necessary.md)

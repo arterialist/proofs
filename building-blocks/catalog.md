@@ -172,6 +172,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [Six diffraction peaks](successor-and-division/a-powder-test-with-six-peaks.md) give a proposed measurement of a crystal-frame metric change in a specified ideal eight-site cell. The plan sets noise, missing-line and resolution tests.
 
+[Twenty small grids](successor-and-division/a-finite-measurement-of-crystal-symmetry.md) determine integral rotation representations in a proposed argument. The [counting tool](successor-and-division/testing-all-crystal-classes.md) checks all 73 arithmetic classes through index 128. [One substituted site](successor-and-division/a-single-substitution-in-a-cubic-crystal.md) turns the count into a prediction about atomic coordinates.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
