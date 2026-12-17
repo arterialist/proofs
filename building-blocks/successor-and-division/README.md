@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [A test of six shape measurements from a single radial diffraction profile](a-powder-test-with-six-peaks.md)
 - [A prediction that 91 small grids determine the symmetry counts at every size](which-small-grids-determine-the-rest.md)
 - [A proposed sharp bound on how long a difference can stay hidden from joint tests](how-many-joint-tests-are-necessary.md)
 - [Networks with matching lower moments, and the best accuracy for binary return probes](networks-that-need-higher-moments.md)
