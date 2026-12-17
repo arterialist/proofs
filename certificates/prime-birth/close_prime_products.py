@@ -79,10 +79,11 @@ def four_prime_integral(p, c, R):
     return total
 
 
-def sample(R, L, omega, c, band, density):
+def sample(R, L, omega, c, band, density, *, sixth=False):
     """Uniform grid on [R,2R); arbitrary frequencies via a block Taylor expansion."""
     spread = band[1]-band[0]
-    wanted = ceil((2*spread+.25)*density*R*L/(2*pi))
+    order = 3 if sixth else 2
+    wanted = ceil((order*spread+.25)*density*R*L/(2*pi))
     block = min(131072, 1 << max(8, (wanted-1).bit_length()))
     n = block*ceil(wanted/block)
     dt = R/n
@@ -94,7 +95,7 @@ def sample(R, L, omega, c, band, density):
     index %= bins
     j = np.arange(block)
     arg = j/mid-1
-    s2 = s4 = worst = 0.
+    s2 = s4 = s6 = worst = 0.
     # No significant contribution can reach the nearest aliases at this grid.
     for base in range(0, n, block):
         values = np.zeros(block, dtype=complex)
@@ -111,10 +112,17 @@ def sample(R, L, omega, c, band, density):
             for pos in (0, block//3, block-1):
                 target = np.sum(c*np.exp(-1j*omega*(R+(base+pos)*dt)))
                 worst = max(worst, abs(values[pos]-target))
-        weights = (8/3)*np.sin(pi*(base+j)/n)**4
+        if sixth:
+            weights = (2**16/12870)*np.sin(pi*(base+j)/n)**16
+        else:
+            weights = (8/3)*np.sin(pi*(base+j)/n)**4
         energy = abs(values)**2
         s2 += np.sum(weights*energy)
         s4 += np.sum(weights*energy**2)
+        if sixth:
+            s6 += np.sum(weights*energy**3)
+    if sixth:
+        return np.array([s2/n, s4/n, s6/n]), n, worst
     return s2/n, s4/n, n, worst
 
 def record(writer, j, band, seed=None):
