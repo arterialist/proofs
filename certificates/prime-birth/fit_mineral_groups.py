@@ -17,7 +17,7 @@ from mineral_scans import COMPONENTS, components
 from scipy.optimize import minimize
 
 
-def constrained(lines, bp, initial, corr, error, modes):
+def constrained(lines, bp, initial, corr, error, modes, *, with_displacement=False):
     """Reduced fit in orthonormal coordinates. modes[:1] gives the scalar fit."""
     a, wa, coefficients, rel, ids, dev = lines
     b, wb, sb = bp
@@ -53,7 +53,10 @@ def constrained(lines, bp, initial, corr, error, modes):
         if not np.isfinite(res.fun):
             raise ValueError("fit failed")
         v = res.x
-    return np.einsum("i,ijk->jk", v[1:] * 0.001, modes)
+    metric = np.einsum("i,ijk->jk", v[1:] * 0.001, modes)
+    if with_displacement:
+        return metric, v[0]
+    return metric
 
 
 def predict(system, d):
