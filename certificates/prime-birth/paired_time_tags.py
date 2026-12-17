@@ -69,12 +69,14 @@ class PairReader:
         a, b = (first+d)*inv % q, (first-d)*inv % q
         return block*q + min(a, b), block*q + max(a, b)
 
-    def recover(self, read):
+    def recover(self, read, *, sentinel=FULL, capacity=None):
         """Return the sorted expansion, total requests and dependent rounds."""
         q = self.q
+        if capacity is None:
+            capacity = self.cap
         queries, rounds = 1, 1
         end = read(self.n)
-        if end == FULL:
+        if end == sentinel:
             return None, queries, rounds
         recovered = []
 
@@ -84,7 +86,7 @@ class PairReader:
             j, i = divmod(left//q, q)
             count = c-j
             a, b = (a-i) % q, (right % q - left % q) % q
-            assert 0 <= count <= self.cap
+            assert 0 <= count <= capacity
             if not count:
                 assert a == b == 0
                 return
@@ -108,7 +110,7 @@ class PairReader:
                 cut = q*((first+last+1)//2)
             assert lo < cut < hi
             mid = read(cut)
-            assert mid != FULL
+            assert mid != sentinel
             queries += 1
             rounds = max(rounds, depth+1)
             visit(lo, cut, left, mid, depth+1)
@@ -119,13 +121,14 @@ class PairReader:
         return recovered, queries, rounds
 
 
-def rice(times):
+def rice(times, count_bits=8):
     """Make a bit string and decode it, including the count and any ties.
 
     Prefix each gap's low k bits with a string of quotient ones and a zero.
     Use the cheapest k for the frame. Split ties in k in favor of smaller k.
     """
-    stream = f"{len(times):08b}"
+    assert len(times) < 1 << count_bits
+    stream = f"{len(times):0{count_bits}b}"
     if times:
         gaps = [t-u for t, u in zip(times, [0]+list(times[:-1]))]
         k = min(range(15), key=lambda b: (len(gaps)*(b+1)+sum(v >> b for v in gaps), b))
@@ -138,12 +141,12 @@ def rice(times):
     return stream
 
 
-def unrice(stream):
-    count = int(stream[:8], 2)
-    p, prev = 8, 0
+def unrice(stream, count_bits=8):
+    count = int(stream[:count_bits], 2)
+    p, prev = count_bits, 0
     times = []
     if count:
-        k = int(stream[8:12], 2)
+        k = int(stream[p:p+4], 2)
         p += 4
         for _ in range(count):
             z = stream.index("0", p)

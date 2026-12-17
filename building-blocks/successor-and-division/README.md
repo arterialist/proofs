@@ -17,6 +17,9 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Identifying the detector channel and time direction after hiding the labels](a-test-of-time-direction-in-detector-records.md)
+- [How we specified the third burst test before reading the files](can-we-tell-which-way-the-recording-runs.md)
+- [When a capacity of 128 fails and how to count wraps](when-the-counter-fills-up.md)
 - [How two remainders recover two events, tested on a second gamma-ray burst](how-two-remainders-locate-two-events.md)
 - [Prediction and controls fixed before reading the second burst](a-second-test-of-the-event-counter.md)
 - [Why independent groups could be enough to hide almost every prime](when-almost-every-prime-is-invisible.md)
