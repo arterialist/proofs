@@ -9,6 +9,7 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [How a delay bound encodes RH, multiplicity and a tensor grid of zero frequencies](what-a-delay-bound-hears-in-the-zeta-zeros.md)
 - [The shortest gap a pair of wide windows can reveal, with a sharp error threshold](the-short-gap-between-wide-windows.md)
 - [A timing prediction on all 14 detectors in a fourth burst](a-fourth-burst-and-a-timing-prediction.md)
 - [The wide-window forecast before reading the fourth burst](predicting-the-recovery-edge.md)

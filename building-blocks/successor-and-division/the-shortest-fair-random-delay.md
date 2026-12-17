@@ -90,13 +90,13 @@ The first coefficient is $1-M(D)$, where $M(x)=\sum_{j\le x}\mu(j)$, by the fact
 
 Our two arguments for review give
 $$
- \frac3{\pi^2}+10^{-622}
+ \frac3{\pi^2}+2.195\cdot10^{-39}
  <\liminf_{D\to\infty}\frac{S(D)}{D^2}
  \le\limsup_{D\to\infty}\frac{S(D)}{D^2}
  \le0.316947222 .
 $$
 
-* The [lower bound](why-positive-probabilities-cost-extra-time.md) uses the oscillation from a nonreal zeta zero to show that every sufficiently large limit requires extra time on the scale of $D^2$. The proof of a strictly positive gap survives without RH. The numerical estimate uses [externally established RH](https://math.mit.edu/~drew/shortgrh/) and interval calculations. Its size is far too small to predict the cost in a device.
+* The [lower bound](why-positive-probabilities-cost-extra-time.md) uses the oscillation from a nonreal zeta zero to show that every sufficiently large limit requires extra time on the scale of $D^2$. The numerical estimate uses a finite interval calculation without RH. The [rate of decay of the bound at different scales](what-a-delay-bound-hears-in-the-zeta-zeros.md) has a separate equivalence with RH. The lower estimate is far too small to predict the cost in a device.
 * The [upper bound](building-a-short-random-delay.md) is constructive. There is a simple design with constant $1/3$ and a refinement using a checked finite table. The latter asymptotically costs at most 4.3% over the optimum.
 
 We have no proof here that the two limiting quantities agree. The finite checks and analytic estimates are offered for independent review. No claim of priority is made.

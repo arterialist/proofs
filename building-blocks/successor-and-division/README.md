@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [How a delay bound encodes RH, multiplicity and a tensor grid of zero frequencies](what-a-delay-bound-hears-in-the-zeta-zeros.md)
 - [The shortest gap a pair of wide windows can reveal, with a sharp error threshold](the-short-gap-between-wide-windows.md)
 - [A timing prediction on all 14 detectors in a fourth burst](a-fourth-burst-and-a-timing-prediction.md)
 - [The wide-window forecast before reading the fourth burst](predicting-the-recovery-edge.md)
