@@ -116,6 +116,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [One-bit microwave measurements](successor-and-division/what-a-bit-reveals-about-loss.md) distinguished the two acquisition campaigns on 100 new sweeps using adjacent agreement, versus 98 for the more complex reader. [The wall-distance estimate](successor-and-division/how-far-away-is-the-wall.md) missed its target by 14.8%. The measurements show both a useful distinction and a calibration ambiguity.
 
+[All local spacings from short prime sums](successor-and-division/all-local-spacings-from-short-prime-sums.md) proposes a GUE equivalence using only primes below a fixed power just above one half, with the higher interactions retained. It uses [a half-band inverse problem](successor-and-division/the-half-band-for-point-patterns.md) and admits [a one-bit observation formulation](successor-and-division/all-local-spacings-from-one-bit-observations.md). The required statistical limit remains conjectural.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
