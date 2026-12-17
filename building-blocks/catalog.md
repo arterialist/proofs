@@ -142,6 +142,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [The sixth-moment sign test](successor-and-division/a-sign-change-in-the-sixth-moment.md) specifies a comparison with three different forecasts once a proper subproduct can exceed the observation scale.
 
+[A frequency measurement from allowed gaps](successor-and-division/can-remainder-counts-reveal-the-zero-frequencies.md) fixes a test of the first zeta frequencies using a smoothed count on multiples of five.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

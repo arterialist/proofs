@@ -9,6 +9,7 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Forecast for recovering frequencies from forbidden remainders alone](can-remainder-counts-reveal-the-zero-frequencies.md)
 - [An advance test of a sign change after removing the contribution of matched pairs](a-sign-change-in-the-sixth-moment.md)
 - [What corrected the missed-particle and fluctuating-count tests](calibrating-the-blind-count.md)
 - [New predictions for calibrated losses and uncertain population counts](two-predictions-for-imperfect-counts.md)
