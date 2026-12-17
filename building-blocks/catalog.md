@@ -182,6 +182,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [Predicting withheld diffraction angles](successor-and-division/predicting-the-missing-part-of-a-scan.md) tests transfer from low to high angles within specimens that have already been studied.
 
+[Six powder lines](successor-and-division/how-six-powder-lines-determine-a-tensor.md) gives the minimum one-site periods for a local shape measurement on three cubic grids. [Simulated line profiles](successor-and-division/the-noise-limit-of-six-powder-lines.md) expose the sensitivity to overlap and profile mismatch. In [392 mineral comparisons](successor-and-division/symmetry-in-the-mineral-scans.md), directional estimates beat a matched uniform model in 281 cases. [Predicting withheld angles](successor-and-division/testing-unseen-diffraction-angles.md) gave a smaller benefit. A [two-scan tool](successor-and-division/comparing-two-powder-scans.md) reproduces the calculation on text files.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
