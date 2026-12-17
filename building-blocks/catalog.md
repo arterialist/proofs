@@ -154,6 +154,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [Reconstructing grid counts from waves](successor-and-division/can-the-waves-reconstruct-the-grid.md) fixes an amplitude and phase test before the numerical reconstruction.
 
+[Counting forbidden remainders](successor-and-division/from-forbidden-remainders-to-waves.md) and [the two frequency experiments](successor-and-division/what-the-remainder-frequencies-showed.md) connect the pair singular series to two different constraints on a plane grid, with a high-precision check of the finite signals.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.

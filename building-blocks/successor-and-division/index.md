@@ -9,6 +9,8 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [How local remainders and spacing rules lead to the zero waves](from-forbidden-remainders-to-waves.md)
+- [The two-thirds frequency shift and three spurious peaks](what-the-remainder-frequencies-showed.md)
 - [A test of predicting the whole integer trace, including the peaks that missed](can-the-waves-reconstruct-the-grid.md)
 - [Why the same zero appears at different speeds in every dimension](the-same-zero-in-every-dimension.md)
 - [Exact grid counts through 65,659,969 and the failed fourth-dimension target](what-the-integer-grids-revealed.md)
