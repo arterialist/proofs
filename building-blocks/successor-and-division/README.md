@@ -17,6 +17,9 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [A one-shape difference at every doubled odd prime, and a growth criterion for RH](when-two-crystals-differ-by-one.md)
+- [A crystal-cell calculator and checks against rotations and published tables](what-the-crystal-rotations-kept.md)
+- [Exact counts by retained rotation group for all three cubic parents](counting-crystal-cells-by-symmetry.md)
 - [An exact expansion of the grid signal, including its smooth correction](an-exact-expansion-of-the-grid-count.md)
 - [How the zero waves reproduced all 30 peaks, including the misses](the-waves-predicted-the-misses-too.md)
 - [Why a longer measurement in four dimensions shows nine of the first ten waves](far-beyond-the-last-grid.md)
