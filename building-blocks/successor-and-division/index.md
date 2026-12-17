@@ -9,6 +9,7 @@ Start with the [illustrated guide](../../output/pdf/what-counting-learns-from-di
 - [Counting two halves and the Riemann hypothesis](two-halves-and-the-riemann-hypothesis.md)
 - [Counting farther and letting fewer primes survive](rare-prime-survival-and-rh.md)
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [Testing binary prime openings against a random pattern and a lower threshold](can-an-on-off-detector-measure-wave-power.md)
 - [Testing the predicted brightness of a spectrum made from zeta zeros](what-the-brightest-prime-waves-should-do.md)
 - [The directional fit on 392 mineral specimens and its 83 controls](symmetry-in-the-mineral-scans.md)
 - [How accurately the missing angles could be predicted](testing-unseen-diffraction-angles.md)
