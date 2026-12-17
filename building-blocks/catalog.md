@@ -106,6 +106,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [The primes in one random projection](successor-and-division/the-primes-in-one-random-projection.md) gives a proposed recovery proof for a random view of the zeta rotations, even with [one bit per bend](successor-and-division/one-bit-per-bend.md). The [standalone reader](../certificates/prime-birth/read_bends.py) uses a 16 KiB recording. The [original](successor-and-division/what-one-projection-recovered.md), [one-bit](successor-and-division/the-one-bit-projection-experiment.md) and [interpolation](successor-and-division/does-the-second-sample-help.md) simulations report failures and negative controls.
 
+[Zero spacings and the power of bends](successor-and-division/zero-spacings-and-the-power-of-bends.md) derives the separate-prime regime of a fluctuation curve and proposes an equivalence of the full curve to the pair correlation conjecture. [Reflecting a one-bit recording](successor-and-division/reflecting-a-one-bit-recording.md) gives a single-trace formulation with [a sparse version](successor-and-division/how-many-bits-to-test-zero-statistics.md). The pair correlation prediction beyond the restricted range remains conjectural.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
