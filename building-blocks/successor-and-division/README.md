@@ -17,6 +17,7 @@ Read [What counting learns from division](../../output/pdf/what-counting-learns-
 ## Research notes and experiments
 
 - [The shape of counting and division, including the tensor tests](counting-projection-and-tensors.md)
+- [A follow-up test of extra lines and a shared metric fit after peak overlap](testing-extra-powder-lines.md)
 - [A proposed reconstruction theorem from 20 states in three dimensions](a-finite-measurement-of-crystal-symmetry.md)
 - [Supercell counts across all 73 arithmetic crystal classes](testing-all-crystal-classes.md)
 - [An eight-site crystal with only inversion left, including coordinates](a-single-substitution-in-a-cubic-crystal.md)
