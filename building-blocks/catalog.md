@@ -104,6 +104,8 @@ The [shortest fair random delay](successor-and-division/the-shortest-fair-random
 
 [What a delay bound hears in the zeta zeros](successor-and-division/what-a-delay-bound-hears-in-the-zeta-zeros.md) gives a one-sided criterion for RH and an extremal matrix formula. A finite tensor calculation checks 26,615 frequency differences. The revised [positive-weight bound](successor-and-division/why-positive-probabilities-cost-extra-time.md) itself needs no RH.
 
+[The primes in one random projection](successor-and-division/the-primes-in-one-random-projection.md) gives a proposed recovery proof for a random view of the zeta rotations, even with [one bit per bend](successor-and-division/one-bit-per-bend.md). The [standalone reader](../certificates/prime-birth/read_bends.py) uses a 16 KiB recording. The [original](successor-and-division/what-one-projection-recovered.md), [one-bit](successor-and-division/the-one-bit-projection-experiment.md) and [interpolation](successor-and-division/does-the-second-sample-help.md) simulations report failures and negative controls.
+
 [Repeated prime factors under addition](successor-and-division/repeated-prime-factors-under-shifts.md) gives an exact shift covariance, two recoveries of the prime-counting criterion and, assuming integer abc, a sharp law for exceptional pairs at prescribed gaps.
 
 [A count for zero location and multiplicity](successor-and-division/finite-count-and-zero-multiplicity.md) uses integers through $2^m$. Its exponential growth rate is zero by RH. Each repeated zero would strictly increase the limiting constant.
